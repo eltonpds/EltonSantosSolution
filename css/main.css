@@ -1,0 +1,37 @@
+@charset "UTF-8";
+/*!
+ * Copyright 2026 Elton Santos
+ * Licensed under MIT (https://github.com/eltonpds)
+ */
+:root,
+[data-bs-theme=light] {
+  --bs-swiss: #E6021C;
+  --bs-btn-swiss-radius: 20px;
+}
+
+body {
+  .navbar-transparent{
+    background-color: transparent;
+  }
+  .btn-termin{
+    height: 85%;
+    font-size: small;
+  }
+  .btn-swiss {
+    color: azure;
+    background-color: var(--bs-swiss);
+    border-radius: var(--bs-btn-swiss-radius);
+  }
+  h1{
+    font-weight: bold;
+  }
+  h1>span{
+    color: var(--bs-swiss);
+  }
+  p{
+    font-weight: bold;
+  }
+  #main-background-image{
+    margin-top: -7rem;
+  }
+}
