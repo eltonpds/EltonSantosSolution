@@ -12,6 +12,7 @@
   --bs-pink: #d63384;
   --bs-red: #dc3545;  
   --bs-swiss: #E6021C;
+  --bs-techpro-color: #0475F0;
   --bs-orange: #fd7e14;
   --bs-yellow: #ffc107;
   --bs-green: #198754;
@@ -2992,8 +2993,8 @@ textarea.form-control-lg {
   }
 }
 .btn:hover {
-  color: var(--bs-btn-hover-color);
-  background-color: var(--bs-btn-hover-bg);
+  /* color: var(--bs-btn-hover-color); */
+  background-color: var(--bs-techpro-color);
   border-color: var(--bs-btn-hover-border-color);
 }
 .btn-check + .btn:hover {
@@ -3798,7 +3799,7 @@ textarea.form-control-lg {
 .nav {
   --bs-nav-link-padding-x: 1rem;
   --bs-nav-link-padding-y: 0.5rem;
-  --bs-nav-link-font-weight: ;
+  --bs-nav-link-font-weight: var(--bs-btn-font-weight);
   --bs-nav-link-color: var(--bs-link-color);
   --bs-nav-link-hover-color: var(--bs-link-hover-color);
   --bs-nav-link-disabled-color: var(--bs-secondary-color);
@@ -3813,8 +3814,8 @@ textarea.form-control-lg {
   display: block;
   padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
   font-size: var(--bs-nav-link-font-size);
-  font-weight: var(--bs-nav-link-font-weight);
-  color: var(--bs-gray-500);
+  font-weight: bold;
+  color: var(--bs-gray-800);
   text-decoration: none;
   background: none;
   border: 0;

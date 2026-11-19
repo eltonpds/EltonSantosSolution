@@ -10,6 +10,35 @@
 }
 
 body {
+  .border-link.active{
+    border-bottom: 3px solid var(--bs-swiss);
+    border-radius: 2px;
+  }
+  .border-link {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    background-color: transparent;
+  }
+  .border-link:not(.active)::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2.5px;
+    width: 100%;
+    height: 2px; 
+    background-color: var(--bs-swiss); 
+    border-radius: 2px;
+  
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    transition: transform 0.5s linear;
+  }
+  .border-link:hover::after {
+    transform: scaleX(1);
+    height: 2.5px;
+    bottom: -3px;
+  }
   .navbar-transparent{
     background-color: transparent;
   }
@@ -24,6 +53,7 @@ body {
   }
   h1{
     font-weight: bold;
+    font-size: 4rem;
   }
   h1>span{
     color: var(--bs-swiss);
@@ -33,5 +63,6 @@ body {
   }
   #main-background-image{
     margin-top: -7rem;
+    margin-left: -9rem;
   }
 }
