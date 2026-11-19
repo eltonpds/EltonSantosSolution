@@ -5,14 +5,12 @@
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
  */
 :root,
-[data-bs-theme=light] {
+[data-bs-theme=light] { 
   --bs-blue: #0d6efd;
   --bs-indigo: #6610f2;
   --bs-purple: #6f42c1;
   --bs-pink: #d63384;
   --bs-red: #dc3545;  
-  --bs-swiss: #E6021C;
-  --bs-techpro-color: #0475F0;
   --bs-orange: #fd7e14;
   --bs-yellow: #ffc107;
   --bs-green: #198754;
@@ -2993,7 +2991,7 @@ textarea.form-control-lg {
   }
 }
 .btn:hover {
-  /* color: var(--bs-btn-hover-color); */
+  color: var(--bs-btn-hover-color);
   background-color: var(--bs-techpro-color);
   border-color: var(--bs-btn-hover-border-color);
 }
@@ -3048,6 +3046,26 @@ textarea.form-control-lg {
   --bs-btn-disabled-color: #fff;
   --bs-btn-disabled-bg: #0d6efd;
   --bs-btn-disabled-border-color: #0d6efd;
+}
+
+.btn-techpro {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--bs-techpro-color);
+  --bs-btn-border-color: var(--bs-techpro-color);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #0b5ed7;
+  --bs-btn-hover-border-color: #0a58ca;
+  --bs-btn-focus-shadow-rgb: 49, 132, 253;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #0a58ca;
+  --bs-btn-active-border-color: #0a53be;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #0d6efd;
+  --bs-btn-disabled-border-color: #0d6efd;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  border-radius: var(--bs-btn-swiss-radius);
 }
 
 .btn-secondary {
