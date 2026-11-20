@@ -1,112 +1,216 @@
 <!DOCTYPE html>
 <html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elton Santos Solution</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Elton Santos Solution</title>
 
-    <link rel="stylesheet" href="./css/main.css" />
-    <link rel="stylesheet" href="./css/bootstrap.css" />
-</head>
-<body>
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-transparent">
+        <link rel="stylesheet" href="./css/main.css" />
+        <link rel="stylesheet" href="./css/bootstrap.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-transparent">
+                <div class="container">
+                    <a class="navbar-brand" href="#">
+                        <img src="./icons/logo/TechPro-Solutions-Logo-70.webp" alt="TechPro Solutions Logo" />
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link border-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link border-link" href="#">Leistungen</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link border-link" href="#">Über uns</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link border-link" href="#">Kontakt</a>
+                            </li>
+                        </ul>
+                        <ul class="navbar-nav me-5">
+                            <li class="nav-item">
+                                <button class="btn btn-swiss btn-termin d-flex px-5">
+                                    <img src="./icons/header-icons/calender-32.webp" class="mr-4" /> 
+                                    <p class="ml-2 mt-1">Termin buchen</p>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>    
+
+        <main>
             <div class="container">
-                <a class="navbar-brand" href="#">
-                    <img src="./icons/logo/TechPro-Solutions-Logo-70.webp" alt="TechPro Solutions Logo" />
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link border-link active" aria-current="page" href="#">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link border-link" href="#">Leistungen</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link border-link" href="#">Über uns</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link border-link" href="#">Kontakt</a>
-                        </li>
-                    </ul>
-                    <ul class="navbar-nav me-5">
-                        <li class="nav-item">
-                            <button class="btn btn-swiss btn-termin d-flex px-5">
-                                <img src="./icons/header-icons/calender-32.webp" class="mr-4" /> 
-                                <p class="ml-2 mt-1">Termin buchen</p>
+                <div class="row">
+                    <div class="col-6" id="main-info">
+                        <img id="chevron-background" src="./images/background-images/bright-chevron-arrows.png" />
+                        <h1>
+                            Zuverlässige <br>
+                            IT-Lösung <br>
+                            <span>in der Schweiz</span>
+                        </h1>
+                        <p>
+                            Ob Reparatur, Wartung, oder Entwicklung - <br>
+                            wir sorgen dafür, dass Ihre Technik läuft
+                        </p>
+                            <button class="btn btn-swiss mx-2 px-4">
+                                <img src="./icons/main-icons/setting-icon-32.png" /> 
+                                <span>Jetzt Angebot anfordern</span>
+                                <img src="./icons/main-icons/right-white-arrow-32.png" />
                             </button>
-                        </li>
-                    </ul>
+                            <button class="btn btn-techpro-secondary mx-3 px-4 arrow-icons"> 
+                                <span>Mehr erfahren</span>
+                                <img id="blue-arrow" src="./icons/main-icons/down-blue-arrow-32.png" />
+                                <img id="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
+                            </button>
+                        
+                    </div>
+                    <div class="col-6">
+                        <img id="main-background-image" style="width:900px;" src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png"/>
+                    </div>
                 </div>
             </div>
-        </nav>
-    </header>    
+            <div class="container-fluid" id="inline-services">            
+                <div class="d-flex justify-content-evenly px-5">
+                    <figure>
+                        <img src="./icons/service-icons/maintanance-icon.png" />
+                        <figcaption>PC & Laptop <br/> Wartung</figcaption>
+                    </figure>    
+                        <span class="divider" aria-hidden="true"></span>
+                    <figure>
+                        <img src="./icons/service-icons/diagnosis-icon.png" />
+                        <figcaption>Fehlerdiagnose &<br/> Reparatur</figcaption>
+                    </figure>                
+                        <span class="divider" aria-hidden="true"></span>    
+                    <figure>
+                        <img src="./icons/service-icons/hardware-icon.png" />
+                        <figcaption>Hardware-<br/>austasch</figcaption>
+                    </figure>
+                        <span class="divider" aria-hidden="true"></span>
+                    <figure>
+                        <img src="./icons/service-icons/clean-icon.png" />
+                        <figcaption>Reinigung & <br/> Optimierung</figcaption>
+                    </figure>
+                        <span class="divider" aria-hidden="true"></span>
+                    <figure>
+                        <img src="./icons/service-icons/advice-icon.png" />
+                        <figcaption>IT-Beratung</figcaption>
+                    </figure>                
+                </div>
+            </div>
+        </main>
+        <section>
+            <div class="container-fluid py-4">
+                <h1 class="text-center mt-2">
+                    Unsere Dienstleistungen
+                </h1>
+                <h5 class="text-center mb-4">
+                    Competent. Schnell. Zuverlässig. Transparent.
+                </h5>
+                <div class="d-flex justify-content-evenly">
+                    <div class="card" style="width: 26rem;">
+                        <img src="./icons/service-icons/new-maintanance-icon.png" class="card-img-top icons" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title mb-2">Vorbeugende Instand<wbr>&shy;haltung</h5>
+                            <span>
+                                Regelmässige Wartung zur Vorbeugung von Problemen
 
-    <main>
-        <div class="container">
-            <div class="row">
-                <div class="col-6" id="main-info">
-                    <img id="chevron-background" src="./images/background-images/bright-chevron-arrows.png" />
-                    <h1>
-                        Zuverlässige <br>
-                        IT-Lösung <br>
-                        <span>in der Schweiz</span>
-                    </h1>
-                    <p>
-                        Ob Reparatur, Wartung, oder Entwicklung - <br>
-                        wir sorgen dafür, dass Ihre Technik läuft
-                    </p>
-                        <button class="btn btn-swiss mx-2 px-4">
-                            <img src="./icons/main-icons/setting-icon-32.png" /> 
-                            <span>Jetzt Angebot anfordern</span>
-                            <img src="./icons/main-icons/right-white-arrow-32.png" />
-                        </button>
-                        <button class="btn btn-techpro-secondary mx-3 px-4 arrow-icons"> 
-                            <span>Mehr erfahren</span>
-                            <img id="blue-arrow" src="./icons/main-icons/down-blue-arrow-32.png" />
-                            <img id="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
-                        </button>
-                    
+                                <ul class="service-list">
+                                    <li>🧹 Reinigung</li>
+                                    <li>🔄 Updates</li>
+                                    <li>🚀 Optimierung</li>
+                                    <li>⚡ Überprüfung des Hardware-Zustands</li>
+                                </ul>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 26rem;">
+                        <img src="./icons/service-icons/virus-icon-128.webp" class="card-img-top icons" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Virusentfernung</h5>
+                            <span>
+                                Vollständiger Scan und Entfernung aller Arten von Viren
+
+                                <ul class="service-list">
+                                    <li>🦠 Überprüfung auf Viren</li>
+                                    <li>🛡️ Kontrolle der Sicherheitssysteme</li>
+                                    <li>💡 Ratschläge zur Prävention</li>
+                                </ul>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 26rem;">
+                        <img src="./icons/service-icons/new-hardware-icon-128.webp" class="card-img-top icons" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Hardware-Austausch</h5>
+                            <span>                                
+                                Beschleunigen Sie Ihren PC oder Laptop: Rüsten Sie auf mehr Arbeitsspeicher (RAM), eine schnellere SSD oder eine leistungsstärkere Grafikkarte (GPU) auf.
+
+                                <ul class="service-list">
+                                    <li>💾 Aufrüstung des Arbeitsspeichers (RAM)</li>
+                                    <li>💽 SSD-Einbau</li>
+                                    <li>🎮 Austausch der Grafikkarte (GPU)</li>
+                                </ul>
+                            </span>
+                        </div>
+                    </div>
                 </div>
-                <div class="col-6">
-                    <img id="main-background-image" style="width:900px;" src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png"/>
+                <div class="d-flex justify-content-evenly mt-4">                    
+                    <div class="card" style="width: 26rem;">
+                        <img src="./icons/service-icons/software-instalation-icon-128.webp" class="card-img-top icons" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Installation und Aktuali<wbr>&shy;sierung der Programme</h5>
+                            <span>
+                                Installation und Konfiguration von Betriebssystemen und Software.
+
+                                <ul class="service-list">
+                                    <li>🪟 Installation von Windows</li>
+                                    <li>🔄 Treiber-Updates</li>
+                                    <li>⚙️ Konfiguration der Software</li>
+                                </ul>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 26rem;">
+                        <img src="./icons/service-icons/system-developing-icon-128.webp" class="card-img-top icons" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Web- und Appli<wbr>&shy;kations<wbr>&shy;entwi<wbr>&shy;cklung</h5>
+                            <span>
+                                Professionelle Websites, Online-Shops und massgeschneiderte Software.
+
+                                <ul class="service-list">
+                                    <li>🌐 Websites</li>
+                                    <li>🛒 Online-Shops</li>
+                                    <li>💻 Softwareentwicklung (für Win<wbr>&shy;dows, Mac & Linux)</li>
+                                </ul>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 26rem;">
+                        <img src="./icons/service-icons/online-home-service-icon-128.webp" class="card-img-top icons" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Online- & Vor-Ort-Service</h5>
+                            <span>
+                                Einige Dienstleistungen können online erbracht werden, zum Beispiel:
+
+                                <ul class="service-list">
+                                    <li>💡 Beratung und Orientierung</li>
+                                    <li>🔄 Aktualisierung von Treibern</li>
+                                    <li>👥 Besprechung zur Appli<wbr>&shy;kations<wbr>&shy;ent<wbr>&shy;wick<wbr>&shy;lung</li>
+                                </ul>
+                            </span>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="container-fluid" id="inline-services">            
-            <div class="d-flex justify-content-evenly px-5">
-                <figure>
-                    <img src="./icons/service-icons/maintanance-icon.png" />
-                    <figcaption>PC & Laptop <br/> Wartung</figcaption>
-                </figure>    
-                    <span class="divider" aria-hidden="true"></span>
-                <figure>
-                    <img src="./icons/service-icons/diagnosis-icon.png" />
-                    <figcaption>Fehlerdiagnose &<br/> Reparatur</figcaption>
-                </figure>                
-                    <span class="divider" aria-hidden="true"></span>    
-                <figure>
-                    <img src="./icons/service-icons/hardware-icon.png" />
-                    <figcaption>Hardware-<br/>austasch</figcaption>
-                </figure>
-                    <span class="divider" aria-hidden="true"></span>
-                <figure>
-                    <img src="./icons/service-icons/clean-icon.png" />
-                    <figcaption>Reinigung & <br/> Optimierung</figcaption>
-                </figure>
-                    <span class="divider" aria-hidden="true"></span>
-                <figure>
-                    <img src="./icons/service-icons/advice-icon.png" />
-                    <figcaption>IT-Beratung</figcaption>
-                </figure>
-                
-            </div>
-        </div>
-    </main>
-    <script src="./js/bootstrap.bundle.min.js"></script>
-</body>
+        </section>
+        <script src="./js/bootstrap.bundle.min.js"></script>
+    </body>
 </html>
