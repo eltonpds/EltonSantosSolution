@@ -9,7 +9,8 @@
   --bs-techpro-color: #0475F0;
   --bs-techpro-light: #0476f03d;
   --bs-btn-swiss-radius: 20px;
-  --bs-main-background-color: #F5F7FA;
+  --bs-main-background-color: #F5F7FA; 
+  --bs-secundary-background-color: #1E293B; 
 }
 
 body {  
@@ -190,15 +191,17 @@ body {
   }
   article .card{
       color: #000;
-      background-color: var(--bs-techpro-light);
+    background-color: var(--bs-techpro-light);
       transition: background-color 0.3s, border-color 0.3s linear;
     }
   .btn-primary{
     background-color: var(--bs-techpro-color) !important;
   }
    article .card:hover{
-    background-color: var(--bs-techpro-light);
-    border-color: var(--bs-swiss) !important;
+      color: #fff;
+    background-color: var(--bs-secundary-background-color);
+    border: 2px solid var(--bs-techpro-color) !important;
+    /* border-color: var(--bs-techpro-color) !important; */
 
     .btn-primary{
       border-color: #fff !important;
