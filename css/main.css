@@ -5,7 +5,7 @@
  */
 :root,
 [data-bs-theme=light] {
-  --bs-swiss: #E6021C;
+  --bs-swiss: #DA291C;
   --bs-techpro-color: #0475F0;
   --bs-techpro-light: #0476f03d;
   --bs-btn-swiss-radius: 20px;
@@ -210,5 +210,27 @@ body {
   }
   .service-list2{
     font-size: .9rem;
+  }
+  aside{
+    h3{
+      color: #F8FAFC;
+    }
+    p, span{
+      color: #E9EAEE;
+    }
+    background-image: url('../images/background-images/twilight-laketown-church-tower.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+  }
+  #form {
+    h3{
+      color: #000;
+    }
+    color: #000;
+    background-color: #fff;
+    border-radius: var(--bs-btn-swiss-radius);
+    margin-right: 2rem !important;
   }
 }
