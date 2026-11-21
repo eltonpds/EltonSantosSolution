@@ -147,11 +147,13 @@ body {
     margin-bottom: 25px;
     background-color: #cbd5e1;
   }
-  .service-list{
+  ul{
     list-style-type: none;
-    margin-left: -20px;
   }
-  .card img {
+  .card ul{
+    margin-left: -30px;
+  }
+  section .card img {
     width: 12% !important;
     margin-top: 10px;
     margin-left: 10px;
@@ -162,13 +164,13 @@ body {
     background-color: #fff;
     transition: width 0.3s;
   }
-  .card{    
+  section .card{    
     border: 1px solid var(--bs-techpro-light) !important;
     background-color: var(--bs-main-background-color);    
     
     transition: width 0.3s, margin-top 0.3s, color 0.3s, background-color 0.3s linear;
   }
-  .card:hover{
+  section .card:hover{
     margin-top: -8px;
     color: #fff;
     background-color: var(--bs-techpro-color);
@@ -182,5 +184,28 @@ body {
     .service-list{
       font-size: 1.1rem;
     }
+  }
+  article{
+    background-color: var(--bs-main-background-color);
+  }
+  article .card{
+      color: #000;
+      background-color: var(--bs-techpro-light);
+      transition: background-color 0.3s, border-color 0.3s linear;
+    }
+  .btn-primary{
+    background-color: var(--bs-techpro-color) !important;
+  }
+   article .card:hover{
+    background-color: var(--bs-techpro-light);
+    border-color: var(--bs-swiss) !important;
+
+    .btn-primary{
+      border-color: #fff !important;
+      background-color: var(--bs-swiss) !important;
+    }
+  }
+  .service-list2{
+    font-size: .9rem;
   }
 }
