@@ -7,6 +7,9 @@
 
         <link rel="stylesheet" href="./css/main.css" />
         <link rel="stylesheet" href="./css/bootstrap.css" />
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/css/intlTelInput.css">
+
     </head>
     <body>
         <header>
@@ -513,51 +516,92 @@
                 </div>
             </div>
         </section>
-        <section id="main-contact-section" class="m-5">
-            <div class="container d-flex justify-content-evenly">
-                <div id="contact-section"  class="col-7 my-4 pt-4">
-                    <h3>
-                        Kontaktieren Sie uns
-                    </h3>
-                    <p>
-                        Haben Sie Fragen, benötigen Sie ein Angebot <br>
-                        oder möchten Sie einen Termin vereinbaren? <br>
-                        Wir sind gerne für sie da! <br>
-                    </p>
-                    <span><img src="./icons/contact-icons/telefon-icon-16.webp" alt="Phone Icon" /> +99 99 999 99 99</span><br>
-                    <span><img src="./icons/contact-icons/email-icon-16.webp" alt="Email Icon" /> info@techpro.com</span><br>
-                    <span><img src="./icons/contact-icons/location-icon-16.webp" alt="Location Icon" /> Uznach, St. Gallen, Schweiz</span><br>
-                </div>
-                <div class="col-5">
-                    <div id="form" class="my-4 p-4">
-                        <form>
-                            <h3>Ihre Anfrage</h3>
-                            <div class="mb-3">
-                                <input type="email" placeholder="Name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                                <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-                            </div>
-                            <div class="mb-3">
-                                <input type="password" placeholder="Email" class="form-control" id="exampleInputPassword1">
-                            </div>
-                            <div class="mb-3">
-                                <select class="form-select" aria-label="Default select example">
-                                    <option selected>Anliegen wählen</option>
-                                    <option value="1">One</option>
-                                    <option value="2">Two</option>
-                                    <option value="3">Three</option>
-                                </select>
-                            </div>
-                            <div class="mb-3">
-                                <textarea type="password" placeholder="Ihre Nachricht" class="form-control" id="exampleInputPassword1"></textarea>
-                            </div>
-                            <div class="d-flex justify-content-end">
-                                <button type="submit" class="btn btn-swiss px-5">Submit</button>
-                            </div>
-                        </form>
+        <div id="contact-and-footer">
+            <section id="main-contact-section" class="">
+                <div class="container d-flex justify-content-evenly">
+                    <div id="contact-section"  class="col-7 my-4 pt-4">
+                        <h3>
+                            Kontaktieren Sie uns
+                        </h3>
+                        <p>
+                            Haben Sie Fragen, benötigen Sie ein Angebot <br>
+                            oder möchten Sie einen Termin vereinbaren? <br>
+                            Wir sind gerne für sie da! <br>
+                        </p>
+                        <span><img src="./icons/contact-icons/telefon-icon-32.webp" alt="Phone Icon" /> +99 99 999 99 99</span><br>
+                        <span><img src="./icons/contact-icons/email-icon-32.webp" alt="Email Icon" /> info@techpro.com</span><br>
+                        <span><img src="./icons/contact-icons/location-icon-32.webp" alt="Location Icon" /> Uznach, St. Gallen, Schweiz</span><br>
+                    </div>
+                    <div class="col-5">
+                        <div id="form" class="my-4 py-2 px-3">
+                            <form>
+                                <h3>Ihre Anfrage</h3>
+                                <div class="mb-3">
+                                    <input type="text" placeholder="Name" class="form-control" id="inputName" aria-describedby="nameHelp">
+                                </div>
+                                <div class="mb-3">
+                                    <input id="phone" name="phone" type="tel" placeholder="Telefon Nummer" class="form-control" id="inputTelefonNumber">
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" placeholder="Email" class="form-control" id="inputEmail">
+                                </div>
+                                <div class="mb-3">
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected>Anliegen wählen</option>
+                                        <option value="1">Wartung</option>
+                                        <option value="2">Reinigung</option>
+                                        <option value="3">Entwicklung</option>
+                                        <option value="4">Fragen</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea type="password" placeholder="Ihre Nachricht" class="form-control" id="inputTextArea"></textarea>
+                                </div>
+                                <div class="d-flex justify-content-end">
+                                    <button type="submit" class="btn btn-swiss px-5">Submit</button>
+                                </div>
+                            </form>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
+            <footer class="pt-2">
+                <div class="container">
+                    <div class="row">  
+                        <div class="col-4 d-flex justify-content-center">
+                            <h6 class="align-self-center">
+                                <img src="./icons/footer-icons/shiny-security-icon-32.webp"> Sichere Daten
+                            </h6>
+                        </div>         
+                        <div class="col-4 d-flex  justify-content-center">
+                            <h6>
+                                <img src="./icons/footer-icons/shiny-thunder-icon-32.webp"> Schnelle Hilfe
+                            </h6>
+                        </div>            
+                        <div class="col-4 d-flex  justify-content-center">
+                            <h6>
+                                <img src="./icons/footer-icons/shiny-heart-icon-32.webp"> Persönlicher Service
+                            </h6>
+                        </div>   
+                    </div>       
+                    <div class="row">                        
+                        <div class="d-flex  justify-content-center">
+                            <h6 class="text-center">
+                                &copy; 2026 Elton Santos - IT Solutions. Alle Rechte vorbehalten
+                            </h6>
+                        </div> 
+                    </div>              
+                </div>                
+            </footer>
+        </div>
         <script src="./js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/js/intlTelInput.min.js"></script>
+        <script>
+            const input = document.querySelector("#phone");
+            window.intlTelInput(input, {
+                loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/js/utils.js"),
+            });
+        </script>
+
     </body>
 </html>

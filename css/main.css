@@ -309,18 +309,23 @@ body {
   .steps-texts p{
     margin-bottom: .3rem !important;
   }
+  #contact-and-footer{   
+    background-image: url('../images/background-images/twilight-laketown-church-tower.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: var(--bs-btn-border-radius);
+    border-top-right-radius: var(--bs-btn-border-radius);
+  }
   #main-contact-section{
     h3{
       color: #F8FAFC;
     }
     p, span{
       color: #E9EAEE;
+      font-size: 1.2rem;
+      font-weight: 500;
     }
-    background-image: url('../images/background-images/twilight-laketown-church-tower.png');
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    border-radius: 20px;
   }
   #form {
     h3{
@@ -330,5 +335,31 @@ body {
     background-color: #fff;
     border-radius: var(--bs-btn-border-radius);
     margin-right: 2rem !important;
+  }
+  .form-control:focus{
+    border-color: var(--bs-secundary-background-color) !important;
+    box-shadow: 0 0 0 0.25rem rgba(30, 41, 59, 0.25);
+  }
+  .form-select:focus{
+    box-shadow: 0 0 0 0.25rem rgba(30, 41, 59, 0.25);
+  }
+  .iti{
+    width: 100% !important;
+  }
+  .iti span{
+    color: #000 !important;
+  }
+  .iti__selected-country{
+    background-color: var(--bs-main-background-color);
+  }
+  #contact-and-footer{
+    background-color: #fff;
+    }
+  footer{
+    color: #fff;
+    background-color: #111419;
+  }
+  footer h6{
+    margin-top: auto !important;
   }
 }
