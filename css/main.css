@@ -254,7 +254,7 @@ body {
     background-position: bottom;
   }
   /* Class to be Manipulated via JS */
-  .hoveredFaq {    
+  .clickedFaq {    
     color: #fff !important;
     background-color: var(--bs-secundary-background-color)  !important;
   }

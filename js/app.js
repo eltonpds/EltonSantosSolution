@@ -13,7 +13,7 @@ for (let index = 0; index < allQuestionButton.length; index++) {
     allQuestions.addEventListener('click', function(element){
         const question = element.target;
 
-        question.classList.toggle('hoveredFaq');
+        question.classList.toggle('clickedFaq');
 
         var showedQuestionAnswered = document.getElementsByClassName('collapse show');
         
@@ -23,7 +23,7 @@ for (let index = 0; index < allQuestionButton.length; index++) {
 
             if (element.classList.value.includes('show')){
               const parent = element.parentElement;
-              parent.firstElementChild.firstElementChild.classList.toggle('hoveredFaq');  
+              parent.firstElementChild.firstElementChild.classList.toggle('clickedFaq');  
               var $faq =  $('.faq').find('.collapse.show')
               $faq.collapse('toggle');
             }
