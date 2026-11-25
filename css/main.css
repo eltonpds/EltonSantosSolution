@@ -253,11 +253,16 @@ body {
     background-repeat: no-repeat;
     background-position: bottom;
   }
+  /* Class to be Manipulated via JS */
+  .hoveredFaq {    
+    color: #fff !important;
+    background-color: var(--bs-secundary-background-color)  !important;
+  }
   .faq a{    
     color: #000;
     text-align: left;
     font-weight: 500;
-    background-color:  #fff !important;
+    background-color:  #fff;
   }
   .faq a:hover{    
     color: #fff !important;
