@@ -214,7 +214,7 @@
                 </div>
             </div>
         </section>
-        <article>
+        <article id="plans-price">
             <div class="container py-5">
                 <h4 class="text-center">Transparenz ist unsere Priorität</h4>
                 <h1 class="text-center">Faire Preise, Festpreise</h1>
@@ -358,12 +358,14 @@
 
                 <div class="row d-flex justify-content-center gap-5">
                     <div id="faq-section" class="col-5 development-section align-items-stretch">
-                        <h2 class="p-2">
-                            <img src="./icons/development-icons/new-faq-icon-128.webp">
+                        <div class="d-flex image-title align-items-center">
+                            <img class="development-section-icon" src="./icons/development-icons/new-faq-icon-128.webp">
+                            <h2 class="p-2">
                             Häufig gestellte Fragen
                         </h2>
+                        </div>
 
-                        <div class="faq mt-3 px-2 development-section-child align-items-stretch">
+                        <div class="faq mt-3 px-4 development-section-child align-items-stretch">
                             <div id="faq-1-question" class="faq-1">
                                 <p class="d-inline-flex gap-1">
                                     <a class="btn btn-secondary btn-question" data-bs-toggle="collapse" href="#faq-1" role="button" aria-expanded="" aria-controls="faq-1">
@@ -454,79 +456,61 @@
                         </div>     
                     </div>
                     <div id="work-process" class="col-5 development-section">
-                        <h2 class="p-2">Unser Arbeitsprozess für die Projektentwicklung</h2>
+                        <div class="d-flex image-title align-items-center">
+                            <img class="development-section-icon" src="./icons/development-icons/work-process-128.webp" />
+                            <h2 class="p-2">                            
+                                Unser Arbeitsprozess für die Projektentwicklung
+                            </h2>
+                        </div>
 
-                        <div class="mt-3 development-section-child">
-                            <div class="d-flex my-1 work-process-steps">
-                                <div class="col-2 d-flex steps">
-                                    <p class="text-center">
-                                        1
-                                    </p>
-                                </div>
-                                <div class="col-10 d-flex-inline flex-fill align-self-center steps-texts">
-                                    <h3>Einführung </h3>
+                        <div class="timeline px-4">
+                            <article class="step mt-3">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Einführung</h3>
                                     <p>Besprechung Ihrer Wünsche und Ziele.</p>
                                 </div>
-                            </div>
-                            <div class="d-flex my-1 work-process-steps">
-                                <div class="col-2 d-flex steps">
-                                    <p class="text-center">
-                                        2
-                                    </p>
-                                </div>
-                                <div class="col-10 d-flex-inline flex-fill align-self-center steps-texts">
-                                    <h3>
-                                        Projekt
-                                    </h3>
+                            </article>
+
+                            <article class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Projektplanung</h3>
                                     <p>Projektvorschlag und Struktur.</p>
                                 </div>
-                            </div>
-                            <div class="d-flex my-1 work-process-steps">
-                                <div class="col-2 d-flex steps">
-                                    <p class="text-center">
-                                        3
-                                    </p>
-                                </div>
-                                <div class="col-10 d-flex-inline flex-fill align-self-center steps-texts">
+                            </article>
+
+                            <article class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
                                     <h3>Entwicklung</h3>
-                                    <p>Entwicklung Ihrer Website oder Software.</p>
+                                    <p>Entwicklung Ihrer Website oder Applikation.</p>
                                 </div>
-                            </div>
-                            <div class="d-flex my-1 work-process-steps">
-                                <div class="col-2 d-flex steps">
-                                    <p class="text-center">
-                                        4
-                                    </p>
+                            </article>
+
+                            <article class="step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h3>Zwischenlieferung</h3>
+                                    <p>Präsentation des Entwicklungsstands und Abstimmung möglicher Änderungen.</p>
                                 </div>
-                                <div class="col-10 d-flex-inline flex-fill align-self-center steps-texts">
-                                    <h3>Teillieferung</h3>
-                                    <p>
-                                        Den bisherigen Entwicklungsstand aufzeigen, um Erwartungen abzustimmen und mögliche Fehler zu korrigieren.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="d-flex my-1 work-process-steps">
-                                <div class="col-2 d-flex steps">
-                                    <p class="text-center">
-                                        5
-                                    </p>
-                                </div>
-                                <div class="col-10 d-flex-inline flex-fill align-self-center steps-texts">
+                            </article>
+
+                            <article class="step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
                                     <h3>Tests</h3>
-                                    <p>Vollständige Überprüfung aller Geräte.</p>
+                                    <p>Vollständige Überprüfung und Fehlerkorrektur.</p>
                                 </div>
-                            </div>
-                            <div class="d-flex my-1 work-process-steps">
-                                <div class="col-2 d-flex steps">
-                                    <p class="text-center">
-                                        6
-                                    </p>
-                                </div>
-                                <div class="col-10 d-flex-inline flex-fill align-self-center steps-texts">
+                            </article>
+
+                            <article class="step mb-3">
+                                <div class="step-number">6</div>
+                                <div class="step-content">
                                     <h3>Gesamtlieferung</h3>
-                                    <p>Einführung und Erläuterung des Managements.</p>
+                                    <p>Übergabe, Einführung und Erläuterung des Systems.</p>
                                 </div>
-                            </div>
+                            </article>
                         </div>
                     </div>
                 </div>

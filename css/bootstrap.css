@@ -807,7 +807,7 @@ occupies the whole parents width */
   padding-left: calc(var(--bs-gutter-x) * 0.5); */
   margin-top: var(--bs-gutter-y);
 }
-.row :not(#faq-section,#work-process) {
+.row:not(#chevron-background, #faq-section, #work-process) {
   padding-right: calc(var(--bs-gutter-x) * 0.5);
   padding-left: calc(var(--bs-gutter-x) * 0.5);
 }
