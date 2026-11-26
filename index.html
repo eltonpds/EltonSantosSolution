@@ -66,17 +66,18 @@
                             Ob Reparatur, Wartung, oder Entwicklung - <br>
                             wir sorgen dafür, dass Ihre Technik läuft
                         </p>
-                            <button class="btn btn-swiss mx-2 my-4 px-3">
+                        <div class="scrollspy-button">
+                            <a class="btn btn-swiss mx-2 my-4 px-3 scrollspy" href="#contact">
                                 <img src="./icons/main-icons/setting-icon-32.png" /> 
                                 <span>Jetzt Angebot anfordern</span>
                                 <img src="./icons/main-icons/right-white-arrow-32.png" />
-                            </button>
-                            <button class="btn btn-techpro-secondary mx-3 px-3 arrow-icons"> 
+                            </a>
+                            <a class="btn btn-techpro-secondary mx-3 px-3 arrow-icons scrollspy" href="#services"> 
                                 <span>Mehr erfahren</span>
                                 <img id="blue-arrow" src="./icons/main-icons/down-blue-arrow-32.png" />
                                 <img id="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
-                            </button>
-                        
+                            </a>
+                        </div>                        
                     </div>
                     <div class="col-6" id="main-background">
                         <img id="main-background-image" src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png"/>
@@ -520,7 +521,7 @@
             </div>
         </section>
         <div id="contact-and-footer">
-            <section id="contact" class="">
+            <section id="contact" data-bs-spy="scroll" data-bs-target="#contact" data-bs-offset="0" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
                 <div class="container d-flex justify-content-evenly">
                     <div id="contact-section"  class="col-7 my-4 pt-4">
                         <h3>

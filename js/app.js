@@ -6,7 +6,7 @@ window.addEventListener('scroll', () => {
     navbar.classList.remove('fixed-top');
     navbar.style.transition = "opacity .3s ease-in-out";
     navbar.style.opacity = "1";
-  } else if (window.scrollY > 300){
+  } else if (window.scrollY > 700){
     navbar.style.transition = "opacity .8s ease-in-out";
     navbar.style.opacity = "1";
     navbar.classList.add('fixed-top'); // Adiciona uma classe CSS
