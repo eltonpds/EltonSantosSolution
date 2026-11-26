@@ -40,8 +40,8 @@ for (let index = 0; index < allQuestionButton.length; index++) {
     allQuestions.addEventListener('click', function(element){
         const question = element.target;
         const faqArrowIcon = question.firstElementChild;
-        faqArrowIcon.classList.toggle('spinned');
 
+        faqArrowIcon.classList.toggle('spinned');
         question.classList.toggle('clickedFaq');
 
         var showedQuestionAnswered = document.getElementsByClassName('collapse show');
@@ -53,6 +53,7 @@ for (let index = 0; index < allQuestionButton.length; index++) {
             if (element.classList.value.includes('show')){
               const parent = element.parentElement;
               parent.firstElementChild.firstElementChild.classList.toggle('clickedFaq'); 
+              parent.firstElementChild.firstElementChild.firstElementChild.classList.toggle('spinned');
               var $faq =  $('.faq').find('.collapse.show');
               $faq.collapse('toggle');
             }
