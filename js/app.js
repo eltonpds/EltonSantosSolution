@@ -1,3 +1,22 @@
+const navbar = document.getElementById('navbar');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY == 0) {
+    navbar.classList.add('navbar-transparent'); // Adiciona uma classe CSS
+    navbar.classList.remove('fixed-top');
+    navbar.style.transition = "opacity .3s ease-in-out";
+    navbar.style.opacity = "1";
+  } else if (window.scrollY > 300){
+    navbar.style.transition = "opacity .8s ease-in-out";
+    navbar.style.opacity = "1";
+    navbar.classList.add('fixed-top'); // Adiciona uma classe CSS
+    navbar.classList.remove('navbar-transparent'); // Remove a classe CSS
+  } else {
+    navbar.style.transition = "opacity .5s ease-in-out";
+    navbar.style.opacity = "0";
+  }
+});
+
 
 $(document).ready(function(){
   $(".btn-secundary").click(function(){

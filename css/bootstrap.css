@@ -7079,7 +7079,10 @@ textarea.form-control-lg {
   top: 0;
   right: 0;
   left: 0;
+  opacity: 0;
   z-index: 1030;
+  border-bottom: 1px solid #0476f03d;
+  background-color: #fff;
 }
 
 .fixed-bottom {
