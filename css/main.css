@@ -209,7 +209,7 @@ body {
       font-size: 1.1rem;
     }
   }
-  #plans-price{
+  #prices{
     background-color: var(--bs-main-background-color);
   }
   article .card{
@@ -233,7 +233,7 @@ body {
   .service-list2{
     font-size: .9rem;
   }
-  #main-development-section{
+  #developing{
     background-color: #fff;
   }
   .development-section{
@@ -425,7 +425,7 @@ body {
     border-top-left-radius: var(--bs-btn-border-radius);
     border-top-right-radius: var(--bs-btn-border-radius);
   }
-  #main-contact-section{
+  #contact{
     h3{
       color: #F8FAFC;
     }
