@@ -80,7 +80,12 @@
                         </div>                        
                     </div>
                     <div class="col-6" id="main-background">
-                        <img id="main-background-image" src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp "/>
+                        <picture id="main-background-image">
+                            <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 4320px)">
+                            <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1800.webp" media="(min-width: 3456px)">
+                            <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png">
+                            <img src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png" alt="A background image of Swiss Flag and a Laptop over a table showing a Mountain">
+                        </picture>
                     </div>
                 </div>
             </div>
