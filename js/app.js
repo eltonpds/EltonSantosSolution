@@ -22,7 +22,6 @@ for (let index = 0; index < allQuestionButton.length; index++) {
         const question = element.target;
         const faqArrowIcon = question.firstElementChild;
         faqArrowIcon.classList.toggle('spinned');
-        console.log(faqArrowIcon)
 
         question.classList.toggle('clickedFaq');
 
