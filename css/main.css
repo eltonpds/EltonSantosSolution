@@ -239,7 +239,7 @@ article .card{
   background-color: #fff;
 }
 .development-section{
-  border: 1px solid var(--bs-secundary-background-color);
+  border: 1px solid rgba(30, 41, 59, .3);
   border-radius: var(--bs-border-radius-lg);
 
   .image-title{
@@ -429,6 +429,8 @@ transform: translateX(5px);
   background-position: center;
   border-top-left-radius: var(--bs-btn-border-radius);
   border-top-right-radius: var(--bs-btn-border-radius);
+  margin-top: -1rem;
+  padding-top: 1rem;
   padding-bottom: 1rem;
 }
 #contact{
