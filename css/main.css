@@ -599,7 +599,11 @@ footer h6{
   #chevron-background{
       display: none;
     }  
-  #main-info h1, #main-info  p{
+  #main-info h1{
+    margin-left: -7rem;
+    font-size: 1.8rem;
+  }
+  #main-info  p{
     margin-left: -7rem;
     font-size: 1rem;
   }
@@ -627,7 +631,7 @@ footer h6{
   }
   #main-background-image{
     position: relative;
-    top: -10.7rem; 
+    top: -8.5rem; 
     mask-image: none;
   }
   #inline-services{
