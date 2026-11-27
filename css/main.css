@@ -665,7 +665,7 @@ footer h6{
     font-size: 1.5rem;
   }
   .development-section-icon{
-    margin-top: 1.5rem;
+    vertical-align: middle;
   }
   .timeline::before {
     top: 42px;
