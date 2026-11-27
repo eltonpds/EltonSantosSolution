@@ -710,7 +710,8 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 393px){
+@media only screen and (min-width: 412px){
   #main-background-image{
+    margin-top: -15.5rem;
   }
 }
