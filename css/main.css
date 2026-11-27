@@ -596,7 +596,6 @@ footer h6{
     font-size: 1.5rem;
   }
 }
-
 @media only screen and (min-width: 360px) {
   header{
     background-color: #fff;
@@ -620,6 +619,12 @@ footer h6{
   .scrollspy-button{
     margin-left: -8rem;
   }
+  .btn-swiss :first-child{
+    display: none;
+  }
+  .btn-swiss :last-child{
+    float: right;
+  }
   .btn-techpro-secondary{
     color: #fff;
     background-color: var(--bs-techpro-color);
@@ -637,7 +642,7 @@ footer h6{
   }
   #main-background-image{
     position: relative;
-    top: -8.5rem; 
+    margin-top: -15rem; 
     mask-image: none;
   }
   #inline-services{
@@ -683,5 +688,29 @@ footer h6{
   }
   .contact-span{
     margin-top: 2rem !important;
+  }
+}
+
+@media only screen and (min-width: 375px){
+  #main-background-image{
+    margin-top: -15rem;
+    margin-right: -.7rem;
+  }
+  .faq-arrow-icon{
+    float: right;
+  }
+}
+
+@media only screen and (min-width: 390px){
+  #main-background-image{
+    margin-top: -15rem; 
+  }
+  #contact .col{
+    flex: none;
+  }
+}
+
+@media only screen and (min-width: 393px){
+  #main-background-image{
   }
 }
