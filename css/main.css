@@ -653,7 +653,7 @@ footer h6{
     padding-top: 1rem;
   }
   #prices .card{
-    width: 21rem;
+    width: 100%;
   }
   .development-section:first-child{
     margin-bottom: 1.5rem;
