@@ -122,7 +122,7 @@ p{
   z-index: -1;
   margin-top: -7rem;
   margin-right: -.7rem;
-  mask-image: linear-gradient(to right, transparent 5%, black 20%);  
+  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
 }
 .arrow-icons{
   display: inline-flex;
@@ -422,13 +422,14 @@ transform: translateX(5px);
   font-size: 13px;
 }
 } */
-#contact-and-footer{   
+#contact{   
   background-image: url('../images/background-images/twilight-laketown-church-tower.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   border-top-left-radius: var(--bs-btn-border-radius);
   border-top-right-radius: var(--bs-btn-border-radius);
+  padding-bottom: 1rem;
 }
 #contact{
   h3{
@@ -587,5 +588,81 @@ footer h6{
   }
   .btn-techpro-secondary span{
     font-size: 1.5rem;
+  }
+}
+
+@media only screen and (min-width: 360px) {
+  header{
+    background-color: #fff;
+    border-bottom: 1px solid var(--bs-techpro-light);
+  }
+  #chevron-background{
+      display: none;
+    }  
+  #main-info h1, #main-info  p{
+    margin-left: -7rem;
+    font-size: 1rem;
+  }
+  #main-info {
+    padding-top: 1rem;
+    height: 300px;
+  }
+  .scrollspy-button{
+    margin-left: -8rem;
+  }
+  .btn-techpro-secondary{
+    color: #fff;
+    background-color: var(--bs-techpro-color);
+  }
+  #blue-arrow{
+    display: none !important;
+  }
+  #white-arrow{
+    display: block !important;
+  }
+  #blue-arrow, #white-arrow{
+    width: 32px;
+    height: 32px;
+    margin-top: 15px;
+  }
+  #main-background-image{
+    position: relative;
+    top: -10.7rem; 
+    mask-image: none;
+  }
+  #inline-services{
+    display: none;
+  }
+  #services-section{
+    padding-top: 0.5rem !important;
+  }
+  #services-section h1{
+    font-size: 2.5rem;
+  }
+  #prices{
+    padding-top: 1rem;
+  }
+  .development-section:first-child{
+    margin-bottom: 1.5rem;
+  }
+  #developing h1{
+    font-size: 3rem;
+  }
+  #developing h2{
+    font-size: 1.5rem;
+  }
+  .development-section-icon{
+    margin-top: 1.5rem;
+  }
+  .timeline::before {
+    top: 42px;
+    bottom: 50px;
+  }
+  #contact-section img{
+    width: 25px;
+    height: auto;
+  }
+  .contact-span{
+    margin-top: 2rem !important;
   }
 }

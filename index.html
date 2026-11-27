@@ -50,12 +50,11 @@
                     </div>
                 </div>
             </nav>
-        </header>   
-
+        </header> 
         <main>
-            <div class="container-fluid">
+            <div class="container">
                 <div class="row">
-                    <div class="col-6" id="main-info">
+                    <div class="col" id="main-info">
                         <img id="chevron-background" src="./images/background-images/bright-chevron-arrows.webp" />
                         <h1>
                             Zuverlässige <br>
@@ -63,29 +62,28 @@
                             <span>in der Schweiz</span>
                         </h1>
                         <p>
-                            Ob Reparatur, Wartung, oder Entwicklung - <br>
-                            wir sorgen dafür, dass Ihre Technik läuft
+                            Ob Reparatur, Wartung,<br id="firs-break-row"> oder Entwicklung - <br id="second-break-row">
+                            wir sorgen dafür, <br id="third-break-row"> dass Ihre Technik läuft
                         </p>
-                        <div class="scrollspy-button">
-                            <a class="btn btn-swiss mx-2 my-4 px-3 scrollspy" href="#contact">
+                        <div class="d-flex scrollspy-button">
+                            <a class="btn btn-swiss scrollspy mx-2" href="#contact">
                                 <img src="./icons/main-icons/setting-icon-32.png" /> 
                                 <span>Jetzt Angebot anfordern</span>
-                                <img src="./icons/main-icons/right-white-arrow-32.png" />
+                                <img src="./icons/main-icons/down-white-arrow-32.png" />
                             </a>
-                            <a class="btn btn-techpro-secondary mx-3 px-3 arrow-icons scrollspy" href="#services"> 
+                            <a class="btn btn-techpro-secondary arrow-icons scrollspy" href="#services"> 
                                 <span>Mehr erfahren</span>
                                 <img id="blue-arrow" src="./icons/main-icons/down-blue-arrow-32.png" />
                                 <img id="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
                             </a>
-                        </div>                        
-                    </div>
-                    <div class="col-6" id="main-background">
+                        </div>  
                         <picture id="main-background-image">
                             <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 4320px)">
                             <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1800.webp" media="(min-width: 3456px)">
+                            <source srcset="./images/background-images/system-developing-cuted-icon-256.webp" media="(min-width: 360px)">
                             <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png">
                             <img src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png" alt="A background image of Swiss Flag and a Laptop over a table showing a Mountain">
-                        </picture>
+                        </picture>                      
                     </div>
                 </div>
             </div>
@@ -126,8 +124,8 @@
                 <h5 class="text-center mb-4">
                     Competent. Schnell. Zuverlässig. Transparent.
                 </h5>
-                <div class="d-flex justify-content-evenly">
-                    <div class="card" style="width: 26rem;">
+                <div class="d-flex-inline justify-content-evenly">
+                    <div class="card mb-2" style="width: 21rem;">
                         <img src="./icons/service-icons/new-maintanance-icon.png" class="card-img-top icons" alt="...">
                         <div class="card-body">
                             <h5 class="card-title mb-2">Vorbeugende Instand<wbr>&shy;haltung</h5>
@@ -143,7 +141,7 @@
                             </span>
                         </div>
                     </div>
-                    <div class="card" style="width: 26rem;">
+                    <div class="card mb-2" style="width: 21rem;">
                         <img src="./icons/service-icons/virus-icon-128.webp" class="card-img-top icons" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Virusentfernung</h5>
@@ -158,7 +156,9 @@
                             </span>
                         </div>
                     </div>
-                    <div class="card" style="width: 26rem;">
+                </div>
+                <div class="d-flex-inline justify-content-evenly">                    
+                    <div class="card mb-2" style="width: 21rem;">
                         <img src="./icons/service-icons/new-hardware-icon-128.webp" class="card-img-top icons" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Hardware-Austausch</h5>
@@ -173,9 +173,7 @@
                             </span>
                         </div>
                     </div>
-                </div>
-                <div class="d-flex justify-content-evenly mt-4">                    
-                    <div class="card" style="width: 26rem;">
+                    <div class="card mb-2" style="width: 21rem;">
                         <img src="./icons/service-icons/software-instalation-icon-128.webp" class="card-img-top icons" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Installation und Aktuali<wbr>&shy;sierung der Programme</h5>
@@ -190,7 +188,9 @@
                             </span>
                         </div>
                     </div>
-                    <div class="card" style="width: 26rem;">
+                </div>
+                <div class="d-flex-inline justify-content-evenly mt-4">  
+                    <div class="card mb-2" style="width: 21rem;">
                         <img src="./icons/service-icons/system-developing-icon-128.webp" class="card-img-top icons" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Web- und Appli<wbr>&shy;kations<wbr>&shy;entwi<wbr>&shy;cklung</h5>
@@ -205,7 +205,7 @@
                             </span>
                         </div>
                     </div>
-                    <div class="card" style="width: 26rem;">
+                    <div class="card mb-2" style="width: 21rem;">
                         <img src="./icons/service-icons/online-home-service-icon-128.webp" class="card-img-top icons" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Online- & Vor-Ort-Service</h5>
@@ -224,11 +224,11 @@
             </div>
         </section>
         <article id="prices">
-            <div class="container py-5">
+            <div class="container">
                 <h4 class="text-center">Transparenz ist unsere Priorität</h4>
                 <h1 class="text-center">Faire Preise, Festpreise</h1>
-                <div class="d-flex justify-content-between mt-4">
-                    <div class="card" style="width: 18rem;">
+                <div class="d-flex-inline justify-content-between">
+                    <div class="card" style="width: 21rem;">
                         <div class="card-body">
                             <h6 class="card-title">Diagnose</h6>
                             <h4 class="card-title">Online - Kostenlos</h4>
@@ -260,7 +260,7 @@
                             </a>
                         </div>
                     </div>
-                    <div class="card" style="width: 18rem;">
+                    <div class="card mt-2" style="width: 21rem;">
                         <div class="card-body">
                             <h6 class="card-title">Reinigung & Hardware Dienst&shy;leis&shy;tun&shy;gen</h6>
                             <h4 class="card-title">CHF 50.-</h4>
@@ -293,8 +293,10 @@
                                 Jetzt reservieren
                             </a>
                         </div>
-                    </div>                    
-                    <div class="card" style="width: 18rem;">
+                    </div> 
+                </div>
+                <div class="d-flex-inline justify-content-between">                                       
+                    <div class="card mt-2" style="width: 21rem;">
                         <div class="card-body">
                             <h6 class="card-title">Grundlegende Dienst&shy;leis&shy;tun&shy;gen</h6>
                             <h4 class="card-title">CHF 100.-</h4>
@@ -324,7 +326,7 @@
                             </a>
                         </div>
                     </div>
-                    <div class="card" style="width: 18rem;">
+                    <div class="card mt-2" style="width: 21rem;">
                         <div class="card-body">
                             <h6 class="card-title">Premium Dienstleistungen</h6>
                             <h4 class="card-title">CHF 200.-</h4>
@@ -357,16 +359,16 @@
                 </div>
             </div>
         </article>
-        <section id="developing" class="pb-4">
+        <section id="developing">
             <div class="container mb-3">
-                <div class="d-flex justify-content-center align-items-center mb-3">
+                <div class="d-flex-inline justify-content-center align-items-center mb-3">
                     <div>
-                        <h1 class="text-center mt-4">Web Design & Applikations&shy;entwi&shy;cklung</h1>
+                        <h1 class="text-center mt-4">Web Design & Appli&shy;kations&shy;entwi&shy;cklung</h1>
                     </div>
                 </div>
 
-                <div class="row d-flex justify-content-center gap-5">
-                    <div id="faq-section" class="col-5 development-section align-items-stretch">
+                <div class="row d-flex mb-2">
+                    <div id="faq-section" class="development-section align-items-stretch">
                         <div class="d-flex image-title align-items-center">
                             <img class="development-section-icon" src="./icons/development-icons/new-faq-icon-128.webp">
                             <h2 class="p-2">
@@ -464,9 +466,14 @@
                             </div> -->
                         </div>     
                     </div>
-                    <div id="work-process" class="col-5 development-section">
+                </div>
+                <div class="row d-flex-inline">                    
+                    <div id="work-process" class="development-section">
                         <div class="d-flex image-title align-items-center">
-                            <img class="development-section-icon" src="./icons/development-icons/work-process-128.webp" />
+                            <picture class="development-section-icon">
+                                <source srcset="./icons/development-icons/work-process-64.webp" media="(min-width: 360px)">
+                                <img src="./icons/development-icons/work-process-128.webp" />
+                            </picture>    
                             <h2 class="p-2">                            
                                 Unser Arbeitsprozess für die Projektentwicklung
                             </h2>
@@ -525,24 +532,25 @@
                 </div>
             </div>
         </section>
-        <div id="contact-and-footer">
-            <section id="contact" data-bs-spy="scroll" data-bs-target="#contact" data-bs-offset="0" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
-                <div class="container d-flex justify-content-evenly">
-                    <div id="contact-section"  class="col-7 my-4 pt-4">
-                        <h3>
-                            Kontaktieren Sie uns
-                        </h3>
-                        <p>
-                            Haben Sie Fragen, benötigen Sie ein Angebot <br>
-                            oder möchten Sie einen Termin vereinbaren? <br>
-                            Wir sind gerne für sie da! <br>
-                        </p>
-                        <span><img src="./icons/contact-icons/telefon-icon-32.webp" alt="Phone Icon" /> +99 99 999 99 99</span><br>
-                        <span><img src="./icons/contact-icons/email-icon-32.webp" alt="Email Icon" /> info@techpro.com</span><br>
-                        <span><img src="./icons/contact-icons/location-icon-32.webp" alt="Location Icon" /> Uznach, St. Gallen, Schweiz</span><br>
+        <section id="contact" data-bs-spy="scroll" data-bs-target="#contact" data-bs-offset="0" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+                <div class="container d-flex-inline justify-content-evenly">
+                    <div class="row">
+                        <div id="contact-section"  class="my-4 pt-4">
+                            <h3>
+                                Kontaktieren Sie uns
+                            </h3>
+                            <p>
+                                Haben Sie Fragen, benötigen Sie ein Angebot <br>
+                                oder möchten Sie einen Termin vereinbaren? <br>
+                                Wir sind gerne für sie da! <br>
+                            </p>
+                            <span class="contact-span"><img src="./icons/contact-icons/telefon-icon-32.webp" alt="Phone Icon" /> +99 99 999 99 99</span><br>
+                            <span class="contact-span"><img src="./icons/contact-icons/email-icon-32.webp" alt="Email Icon" /> info@techpro.com</span><br>
+                            <span class="contact-span"><img src="./icons/contact-icons/location-icon-32.webp" alt="Location Icon" /> Uznach, St. Gallen, Schweiz</span><br>
+                        </div>
                     </div>
-                    <div class="col-5">
-                        <div id="form" class="my-4 py-2 px-3">
+                    <div class="row">    
+                        <div id="form" class="p-2">
                             <form>
                                 <h3>Ihre Anfrage</h3>
                                 <div class="mb-3">
@@ -573,36 +581,38 @@
                         </div>
                     </div>
                 </div>
-            </section>
-            <footer class="pt-2">
-                <div class="container">
-                    <div class="row">  
-                        <div class="col-4 d-flex justify-content-center">
-                            <h6 class="align-self-center">
-                                <img src="./icons/footer-icons/shiny-security-icon-32.webp"> Sichere Daten
-                            </h6>
-                        </div>         
-                        <div class="col-4 d-flex  justify-content-center">
-                            <h6>
-                                <img src="./icons/footer-icons/shiny-thunder-icon-32.webp"> Schnelle Hilfe
-                            </h6>
-                        </div>            
-                        <div class="col-4 d-flex  justify-content-center">
-                            <h6>
-                                <img src="./icons/footer-icons/shiny-heart-icon-32.webp"> Persönlicher Service
-                            </h6>
-                        </div>   
-                    </div>       
-                    <div class="row">                        
-                        <div class="d-flex  justify-content-center">
-                            <h6 class="text-center">
-                                &copy; 2026 Elton Santos - IT Solutions. Alle Rechte vorbehalten
-                            </h6>
-                        </div> 
-                    </div>              
-                </div>                
-            </footer>
-        </div>
+        </section>
+        <footer class="pt-2">
+            <div class="container">
+                <div class="row d-flex-inline text-center">  
+                    <div class="col-4 justify-content-center gap-2">
+                        <img src="./icons/footer-icons/shiny-security-icon-32.webp"> 
+                        <h6 class="align-self-center">
+                            <span>Sichere Daten</span>
+                        </h6>
+                    </div>         
+                    <div class="col-4 justify-content-center">
+                        <img src="./icons/footer-icons/shiny-thunder-icon-32.webp"> 
+                        <h6>
+                            <span>Schnelle Hilfe</span>
+                        </h6>
+                    </div>            
+                    <div class="col-4 justify-content-center">
+                        <img src="./icons/footer-icons/shiny-heart-icon-32.webp"> 
+                        <h6>
+                            <span>Persön&shy;licher Service</span>
+                        </h6>
+                    </div>   
+                </div>       
+                <div class="row mt-2">                        
+                    <div class="d-flex  justify-content-center">
+                        <h6 class="text-center">
+                            &copy; 2026 Elton Santos - IT Solutions. Alle Rechte vorbehalten
+                        </h6>
+                    </div> 
+                </div>              
+            </div>                
+        </footer>
         <script src="./js/jquery.min.js"></script>
         <script src="./js/app.js"></script>
         <script src="./js/bootstrap.bundle.min.js"></script>
@@ -613,6 +623,5 @@
                 loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.11/dist/js/utils.js"),
             });
         </script>
-
     </body>
 </html>
