@@ -173,6 +173,10 @@ figcaption{
 #services-section{
   background-color: #fff;
 }
+#service-cards{
+  /* margin-right: calc(-0.5 * 1.5rem);
+  margin-left: calc(-0.5 * 1.5rem); */
+}
 ul{
   list-style-type: none;
 }
