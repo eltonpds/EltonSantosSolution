@@ -617,7 +617,6 @@ footer h6{
   }
   #main-info {
     padding-top: 1rem;
-    height: 300px;
   }
   #main-break-row{
     display: block;
@@ -684,7 +683,8 @@ footer h6{
     vertical-align: middle;
   }
   #work-process-icon{
-    width: 30%;
+    padding-left: .5rem;
+    width: 25%;
   }
   .timeline::before {
     top: 42px;
@@ -706,7 +706,7 @@ footer h6{
   #main-background-image{
     margin-top: -19rem;
     margin-right: -.7rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .6),rgba(0, 0, 0, 1));  
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, 1));  
   }
   .faq-arrow-icon{
     float: right;
@@ -715,7 +715,7 @@ footer h6{
 
 @media only screen and (min-width: 390px){
   #main-background-image{
-    margin-top: -15rem; 
+    margin-top: -19rem; 
   }
   #contact .col{
     flex: none;
@@ -724,21 +724,16 @@ footer h6{
 
 @media only screen and (min-width: 412px){
   #main-background-image{
-    margin-top: -15.5rem;
+    margin-top: -20rem;
   }
 }
 
 @media only screen and (min-width: 601px){ 
-  #main-break-row{
-    display: block;
-  }
   main .container{
     padding-bottom: 1rem;
   }
   #main-background-image{
-    position: absolute;
-    margin-top: -20rem; 
-    margin-left: -3rem;
+    margin-right: -2.6rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
   }
   #inline-services{
@@ -781,8 +776,8 @@ footer h6{
 
 @media only screen and (min-width: 744px){
   #main-background-image{
-    margin-left: 2rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .3), rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
+    margin-right: -7rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .1), rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 1));  
   }
   .btn-swiss :first-child{
     width: 32px;
@@ -795,8 +790,9 @@ footer h6{
 
 @media only screen and (min-width: 768px){
   #main-background-image{
-    margin-left: 8.2rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .8),rgba(0, 0, 0, 1));  
+    margin-right: -2.2rem;
+    height: 330px;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .8),rgba(0, 0, 0, 1));  
   }
   #service-cards .card{
     width: 95%;
