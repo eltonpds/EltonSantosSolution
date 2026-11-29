@@ -8,7 +8,7 @@
   --bs-swiss: #DA291C;
   --bs-techpro-color: #0475F0;
   --bs-techpro-light: #0476f03d;
-  --bs-btn-border-radius: 20px;
+  --bs-btn-border-radius-sm: 20px;
   --bs-btn-border-radius-lg: 50px;
   --bs-steps-border-radius: 50px;
   --bs-main-background-color: #F5F7FA; 
@@ -61,7 +61,7 @@ body {
   color: #fff;
   --bs-btn-hover-color: #fff;
   background-color: var(--bs-swiss);
-  border-radius: var(--bs-btn-border-radius);
+  border-radius: var(--bs-btn-border-radius-sm);
 }
 .btn-techpro-secondary {
   --bs-btn-color: #000;
@@ -78,7 +78,7 @@ body {
   --bs-btn-disabled-color: #fff;
   --bs-btn-disabled-bg: #0d6efd;
   --bs-btn-disabled-border-color: #0d6efd;
-  border-radius: var(--bs-btn-border-radius);
+  border-radius: var(--bs-btn-border-radius-sm);
 }
 .btn-techpro-secondary:hover{
   --bs-btn-hover-color: #fff !important;
@@ -431,8 +431,8 @@ transform: translateX(5px);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  border-top-left-radius: var(--bs-btn-border-radius);
-  border-top-right-radius: var(--bs-btn-border-radius);
+  border-top-left-radius: var(--bs-btn-border-radius-sm);
+  border-top-right-radius: var(--bs-btn-border-radius-sm);
   margin-top: -1rem;
   padding-top: 1rem;
   padding-bottom: 1rem;
@@ -453,7 +453,7 @@ transform: translateX(5px);
   }
   color: #000;
   background-color: #fff;
-  border-radius: var(--bs-btn-border-radius);
+  border-radius: var(--bs-btn-border-radius-sm);
   margin-right: 2rem !important;
 }
 .form-control:focus{
@@ -602,12 +602,15 @@ footer h6{
     border-bottom: 1px solid var(--bs-techpro-light);
   }
   #chevron-background{
-      display: none;
-    }  
+    display: none;
+  }  
   #main-info h1{
     margin-left: -7rem;
     font-size: 1.8rem;
   }
+  main{
+    padding-bottom: 1.5rem;
+  }  
   #main-info  p{
     margin-left: -7rem;
     font-size: 1rem;
@@ -617,10 +620,10 @@ footer h6{
     height: 300px;
   }
   #main-break-row{
-    display: none;
+    display: block;
   }
   .btn{
-    border-radius: var(--bs-btn-border-radius-lg);
+    border-radius: var(--bs-btn-border-radius-sm);
   }
   .scrollspy-button{
     margin-left: -8rem;
@@ -647,8 +650,8 @@ footer h6{
   }
   #main-background-image{
     position: relative;
-    margin-top: -15rem; 
-    mask-image: none;
+    margin-top: -19rem; 
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .4),rgba(0, 0, 0, .6),rgba(0, 0, 0, 1));  
   }
   #inline-services{
     display: none;
@@ -701,8 +704,9 @@ footer h6{
 
 @media only screen and (min-width: 375px){
   #main-background-image{
-    margin-top: -15rem;
+    margin-top: -19rem;
     margin-right: -.7rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .6),rgba(0, 0, 0, 1));  
   }
   .faq-arrow-icon{
     float: right;
