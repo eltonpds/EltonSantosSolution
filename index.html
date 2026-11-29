@@ -57,7 +57,7 @@
                     <div class="col" id="main-info">
                         <img id="chevron-background" src="./images/background-images/bright-chevron-arrows.webp" />
                         <h1>
-                            Zuverlässige
+                            Zuverlässige <br id="main-break-row">
                             IT-Lösung <br>
                             <span>in der Schweiz</span>
                         </h1>
@@ -66,26 +66,27 @@
                             wir sorgen dafür, <br id="third-break-row"> dass Ihre Technik läuft
                         </p>
                         <div class="d-flex scrollspy-button">
-                            <a class="btn btn-swiss scrollspy mx-2" href="#contact">
+                            <a class="btn btn-swiss scrollspy mx-2 arrow-icons" href="#contact">
                                 <img src="./icons/main-icons/setting-icon-32.png" /> 
                                 <span>Jetzt Angebot anfordern</span>
-                                <img src="./icons/main-icons/down-white-arrow-32.png" />
+                                <img class="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
                             </a>
                             <a class="btn btn-techpro-secondary arrow-icons scrollspy" href="#services"> 
                                 <span>Mehr erfahren</span>
                                 <img id="blue-arrow" src="./icons/main-icons/down-blue-arrow-32.png" />
-                                <img id="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
+                                <img class="white-arrow" src="./icons/main-icons/down-white-arrow-32.png" />
                             </a>
-                        </div>  
-                        <picture id="main-background-image">
-                            <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 4320px)">
-                            <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1800.webp" media="(min-width: 3456px)">
-                            <source srcset="./images/background-images/system-developing-cuted-icon-256.webp" media="(min-width: 360px)">
-                            <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png">
-                            <img src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png" alt="A background image of Swiss Flag and a Laptop over a table showing a Mountain">
-                        </picture>                      
+                        </div>                      
                     </div>
-                </div>
+                </div>                
+                <picture id="main-background-image">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 4320px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1800.webp" media="(min-width: 3456px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-600.webp" media="(min-width: 601px)">
+                    <source srcset="./images/background-images/system-developing-cuted-icon-256.webp" media="(min-width: 360px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png">
+                    <img src="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-941.png" alt="A background image of Swiss Flag and a Laptop over a table showing a Mountain">
+                </picture>  
             </div>
             <div class="container-fluid" id="inline-services">            
                 <div class="d-flex justify-content-evenly px-5">
@@ -124,7 +125,7 @@
                 <h5 class="text-center mb-4">
                     Competent. Schnell. Zuverlässig. Transparent.
                 </h5>
-                <div id="service-cards" class="row row-cols-1 row-cols-md-3 g-2">
+                <div id="service-cards" class="row row-cols-1 row-cols-md-2 g-2">
                     <div class="col" style="display: flex; justify-content: center;">
                             <div class="card mb-2 h-100">
                                 <img src="./icons/service-icons/new-maintanance-icon.png" class="card-img-top icons" alt="...">
@@ -235,7 +236,7 @@
             <div class="container">
                 <h4 class="text-center">Transparenz ist unsere Priorität</h4>
                 <h1 class="text-center">Faire Preise, Festpreise</h1>
-                <div class="row row-cols-1 row-cols-md-4 g-2 justify-content-between">
+                <div class="row row-cols-1 row-cols-md-2 g-2 justify-content-between">
                     <div class="col">
                         <div class="card mt-2 h-100">
                             <div class="card-body">
@@ -382,7 +383,7 @@
                 </div>
 
                 <div class="row gap-5">
-                    <div class="col d-flex">
+                    <div class="col col-md-12 d-flex">
                         <div id="faq-section" class="development-section align-items-stretch">
                             <div class="d-flex image-title align-items-center">
                                 <img class="development-section-icon" src="./icons/development-icons/new-faq-icon-128.webp">
@@ -485,12 +486,9 @@
                     <div class="col d-flex">                    
                         <div id="work-process" class="development-section">
                             <div class="d-flex image-title align-items-center">
-                                <picture class="development-section-icon">
-                                    <source srcset="./icons/development-icons/work-process-64.webp" media="(min-width: 360px)">
-                                    <img src="./icons/development-icons/work-process-128.webp" />
-                                </picture>    
+                                <img id="work-process-icon" src="./icons/development-icons/work-process-128.webp" />
                                 <h2 class="p-2">                            
-                                    Unser Arbeitsprozess für die Projektentwicklung
+                                    Unser Arbeits&shy;pro&shy;zess für die Pro&shy;jekt&shy;entwi&shy;cklung
                                 </h2>
                             </div>
 

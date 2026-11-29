@@ -170,7 +170,7 @@ figcaption{
   margin-bottom: 25px;
   background-color: #cbd5e1;
 }
-#services-section{
+#services{
   background-color: #fff;
 }
 #service-cards{
@@ -616,6 +616,12 @@ footer h6{
     padding-top: 1rem;
     height: 300px;
   }
+  #main-break-row{
+    display: none;
+  }
+  .btn{
+    border-radius: var(--bs-btn-border-radius-lg);
+  }
   .scrollspy-button{
     margin-left: -8rem;
   }
@@ -632,13 +638,12 @@ footer h6{
   #blue-arrow{
     display: none !important;
   }
-  #white-arrow{
+  .white-arrow{
     display: block !important;
   }
-  #blue-arrow, #white-arrow{
+  #blue-arrow, .white-arrow{
     width: 32px;
     height: 32px;
-    margin-top: 15px;
   }
   #main-background-image{
     position: relative;
@@ -674,6 +679,9 @@ footer h6{
   }
   .development-section-icon{
     vertical-align: middle;
+  }
+  #work-process-icon{
+    width: 30%;
   }
   .timeline::before {
     top: 42px;
@@ -713,5 +721,89 @@ footer h6{
 @media only screen and (min-width: 412px){
   #main-background-image{
     margin-top: -15.5rem;
+  }
+}
+
+@media only screen and (min-width: 601px){ 
+  #main-break-row{
+    display: block;
+  }
+  main .container{
+    padding-bottom: 1rem;
+  }
+  #main-background-image{
+    position: absolute;
+    margin-top: -20rem; 
+    margin-left: -3rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
+  }
+  #inline-services{
+    display: block;
+
+    .d-flex{
+      align-items: baseline;
+    }
+    figure {
+      font-size: .8rem;
+    }img{
+      width: 40%;
+    }
+    .divider{
+      align-self: self-start;
+      height: 70px;
+      margin-top: 20px;
+      margin-bottom: -80px;
+    }
+  }
+  .scrollspy{
+    align-items: center;
+  }
+  #white-arrow{
+    margin-top: 0;
+  }
+  .btn-swiss :first-child{
+    display: block;
+    width: 32px;
+    height: max-content;
+  }
+  .card-body{
+    padding-bottom: 0rem;
+  }
+  #work-process-icon{
+    width: 20%;
+    padding-left: .4rem;
+  }
+}
+
+@media only screen and (min-width: 744px){
+  #main-background-image{
+    margin-left: 2rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .3), rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
+  }
+  .btn-swiss :first-child{
+    width: 32px;
+    height: 32px;
+  }
+  .white-arrow{
+    margin-top: 0;
+  }
+}
+
+@media only screen and (min-width: 768px){
+  #main-background-image{
+    margin-left: 8.2rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .8),rgba(0, 0, 0, 1));  
+  }
+  #service-cards .card{
+    width: 95%;
+  }
+  #prices .card{
+    width: 98%;
+  }
+  #developing .row{
+    gap: 1rem !important;
+  }
+  #work-process-icon{
+    max-width: 128px;
   }
 }
