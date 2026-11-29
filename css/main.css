@@ -608,9 +608,6 @@ footer h6{
     margin-left: -7rem;
     font-size: 1.8rem;
   }
-  main{
-    padding-bottom: 1.5rem;
-  }  
   #main-info  p{
     margin-left: -7rem;
     font-size: 1rem;
@@ -646,6 +643,9 @@ footer h6{
   #blue-arrow, .white-arrow{
     width: 32px;
     height: 32px;
+  }
+  main .container{
+    padding-bottom: 1rem;
   }
   #main-background-image{
     position: relative;
@@ -738,20 +738,22 @@ footer h6{
   }
   #inline-services{
     display: block;
-
+    margin-top: 1rem;
+    
     .d-flex{
       align-items: baseline;
+      gap: 1rem;
     }
     figure {
-      font-size: .8rem;
+      font-size: 1rem;
     }img{
-      width: 40%;
+      width: 50%;
     }
     .divider{
+      align-items: initial;
       align-self: self-start;
-      height: 70px;
-      margin-top: 20px;
-      margin-bottom: -80px;
+      height: 130px;
+      margin-top: 10px;
     }
   }
   .scrollspy{
