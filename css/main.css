@@ -173,10 +173,6 @@ figcaption{
 #services{
   background-color: #fff;
 }
-#service-cards{
-  /* margin-right: calc(-0.5 * 1.5rem);
-  margin-left: calc(-0.5 * 1.5rem); */
-}
 ul{
   list-style-type: none;
 }
@@ -618,6 +614,9 @@ footer h6{
   #main-break-row{
     display: block;
   }
+  #main-second-break-row{
+    display: none;
+  }
   .btn{
     border-radius: var(--bs-btn-border-radius-sm);
   }
@@ -824,12 +823,66 @@ footer h6{
     height: auto;
   }
 }
-@media only screen and (min-width: 810px){  
+@media only screen and (min-width: 810px){ 
   #main-background-image{
-    margin-right: -3.8rem;
+    margin-right: -3.5rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
   }
   #services .card{
     width:  98%;
+  }
+}
+
+@media only screen and (min-width: 960px){
+  #main-background-image{
+    margin-right: -8.2rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
+  }
+}
+
+@media only screen and (min-width: 1280px){
+  #main-info h1{
+    font-size: 3rem;
+  }
+  #main-info p{
+    font-size: 2rem;
+  } 
+  #main-second-break-row{
+    display: block;
+  }
+  #main-background-image{
+    margin-top: -30rem;
+    margin-right: -5rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
+  }
+  .btn-techpro-secondary{
+    color: initial;
+    background-color: initial;
+
+    #blue-arrow{
+      display: block !important;
+    }
+    .white-arrow{
+      display: none !important;
+    }
+  }
+  #inline-services{
+    .d-flex{
+      width: 1280px;
+      max-width: 100%;
+      box-sizing: border-box;
+
+      justify-content: space-evenly !important;
+    }
+  }
+  #services-cards .card{
+    gap: 2rem !important;
+  }
+  #developing{
+    margin-top: 2rem;
+
+    h1{
+      padding-top: 1rem;
+    }
   }
 }

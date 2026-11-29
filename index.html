@@ -61,6 +61,7 @@
                             IT-Lösung <br>
                             <span>in der Schweiz</span>
                         </h1>
+                        <br  id="main-second-break-row" />
                         <p>
                             Ob Reparatur, Wartung,<br id="firs-break-row"> oder Entwicklung - <br id="second-break-row">
                             wir sorgen dafür, <br id="third-break-row"> dass Ihre Technik läuft
@@ -82,6 +83,7 @@
                 <picture id="main-background-image">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 4320px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1800.webp" media="(min-width: 3456px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1140.webp" media="(min-width: 1280px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-768.webp" media="(min-width: 768px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-744.webp" media="(min-width: 744px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-601.webp" media="(min-width: 601px)">
@@ -130,7 +132,7 @@
                 <h5 class="text-center mb-4">
                     Competent. Schnell. Zuverlässig. Transparent.
                 </h5>
-                <div id="service-cards" class="row row-cols-1 row-cols-md-2 g-2">
+                <div id="service-cards" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-2">
                     <div class="col" style="display: flex; justify-content: center;">
                             <div class="card mb-2 h-100">
                                 <img src="./icons/service-icons/new-maintanance-icon.png" class="card-img-top icons" alt="...">
@@ -241,7 +243,7 @@
             <div class="container">
                 <h4 class="text-center">Transparenz ist unsere Priorität</h4>
                 <h1 class="text-center">Faire Preise, Festpreise</h1>
-                <div class="row row-cols-1 row-cols-md-2 g-2 justify-content-between">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-2 justify-content-between">
                     <div class="col">
                         <div class="card mt-2 h-100">
                             <div class="card-body">
@@ -388,7 +390,7 @@
                 </div>
 
                 <div class="row gap-5">
-                    <div class="col col-md-12 d-flex">
+                    <div class="col col-md-12 col-xl-6 d-flex">
                         <div id="faq-section" class="development-section align-items-stretch">
                             <div class="d-flex image-title align-items-center">
                                 <img class="development-section-icon" src="./icons/development-icons/new-faq-icon-128.webp">
@@ -554,8 +556,8 @@
         <section id="contact" data-bs-spy="scroll" data-bs-target="#contact" data-bs-offset="0" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
             <div class="container d-flex-inline justify-content-evenly">
                 <div class="row justify-content-center">
-                    <div class="col">
-                        <div id="contact-section"  class="my-4">
+                    <div class="col col-xl-6">
+                        <div id="contact-section" class="my-4">
                             <h3>
                                 Kontaktieren Sie uns
                             </h3>
@@ -569,7 +571,7 @@
                             <span class="contact-span"><img src="./icons/contact-icons/location-icon-32.webp" alt="Location Icon" /> Uznach, St. Gallen, Schweiz</span><br>
                         </div>
                     </div>
-                    <div class="col">    
+                    <div class="col col-xl-6">    
                         <div id="form" class="p-2">
                             <form>
                                 <h3>Ihre Anfrage</h3>
@@ -592,7 +594,7 @@
                                     </select>
                                 </div>
                                 <div class="mb-3">
-                                    <textarea type="password" placeholder="Ihre Nachricht" class="form-control" id="inputTextArea"></textarea>
+                                    <textarea type="text" placeholder="Ihre Nachricht" class="form-control" id="inputTextArea" rows="5"></textarea>
                                 </div>
                                 <div class="d-flex justify-content-end">
                                     <button type="submit" class="btn btn-swiss px-5">Submit</button>
