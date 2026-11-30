@@ -390,47 +390,6 @@ border-color: #0878E8;
 transform: translateX(5px);
 }
 
-/* @media (max-width: 600px) {
-.process-section {
-  padding: 18px;
-}
-
-.step {
-  gap: 10px;
-}
-
-.step-number {
-  width: 38px;
-  height: 38px;
-  font-size: 16px;
-}
-
-.timeline::before {
-  left: 18px;
-}
-
-.step-icon {
-  width: 48px;
-  height: 48px;
-}
-
-.step-icon svg {
-  width: 23px;
-  height: 23px;
-}
-
-.step-content {
-  padding: 13px;
-}
-
-.step-content h3 {
-  font-size: 16px;
-}
-
-.step-content p {
-  font-size: 13px;
-}
-} */
 #contact{   
   background-image: url('../images/background-images/twilight-laketown-church-tower.png');
   background-repeat: no-repeat;
@@ -755,8 +714,10 @@ footer h6{
     }
     figure {
       font-size: 1rem;
-    }img{
-      width: 50%;
+    }
+    img{
+      width: 62px;
+      height: auto;
     }
     .divider{
       align-items: initial;
@@ -926,16 +887,35 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 1920px){  
-  #main-background-image{
-    margin-top: -35rem;
-    margin-right: -19.5rem;
-    padding-bottom: 10rem;
+@media only screen and (min-width: 1920px){   
+  .btn-termin p{
+    padding-top: .18rem;
   }
-  main .row{
-    margin-top: 5rem;
+  .scrollspy span{
+    margin-top: initial;
+    font-size: 1.7rem;
+  }
+  .scrollspy img {
+    width: 45px !important;
+    height: auto;
+  }
+  #main-background-image{
+    margin-top: -31rem;
+    margin-right: -19.5rem;
   }
   #inline-services{
-    height: 500px !important;
+    .d-flex{
+      padding-top: 0;
+    }
+    .divider{
+      height: 150px;
+    }
+    figure{
+      font-size: 1.7rem;
+    }
+    img{
+      width:90px;
+      height: auto;
+    }
   }
 }
