@@ -281,10 +281,18 @@ article .card{
   background-color: var(--bs-secundary-background-color)  !important;
 }
 .faq a{    
+  vertical-align: baseline;
   color: #000;
   text-align: left;
   font-weight: 500;
   background-color:  #fff;
+  padding-top: 10px;
+}
+.faq .faq-arrow-icon{
+  margin-top: -1px;
+}
+.faq .card-body{
+  padding-bottom: 1rem;
 }
 .faq a:hover{    
   color: #fff !important;
@@ -786,7 +794,7 @@ footer h6{
     width: 32px;
     height: 32px;
   }
-  .white-arrow{
+  .white-arrow, #blue-arrow{
     margin-top: 0;
   }
 }
