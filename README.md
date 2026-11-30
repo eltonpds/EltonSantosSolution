@@ -54,8 +54,7 @@ The project is built using front-end web technologies.
 | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | Styling and visual presentation |
 | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)| Interactive functionality |
 | ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) | Responsive layout and UI components |
-| ![International Phone Input](https://img.shields.io/badge/International%20Telephone%20Input%20-%20International%20phone%20number%20input%20-%20green)
- | International phone number input |
+| ![International Phone Input](https://img.shields.io/badge/International%20Telephone%20Input%20-%20International%20phone%20number%20input%20-%20green) | International phone number input |
 
 ## Architecture
 
