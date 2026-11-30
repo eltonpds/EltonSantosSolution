@@ -284,9 +284,9 @@ article .card{
   vertical-align: baseline;
   color: #000;
   text-align: left;
-  font-weight: 500;
   background-color:  #fff;
   padding-top: 10px;
+  font-weight: 500;
 }
 .faq .faq-arrow-icon{
   margin-top: -1px;
@@ -921,7 +921,7 @@ footer h6{
   #main-background-image{
     margin-top: -31rem;
     margin-bottom: 2rem;
-    margin-right: -7.5rem;
+    margin-right: -7rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
   }
 }
