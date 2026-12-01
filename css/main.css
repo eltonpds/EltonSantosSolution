@@ -519,51 +519,13 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 2880px) and (max-width: 3455px){
-  #chevron-background{
-      margin-left: -14rem;  
-    } 
-  header li{
-    margin-top: -1rem;
-    font-size: 1.5rem;
-  }
-  .btn-termin{
-    width: 110%;
-    font-size: 1.4rem;
-    margin-top: .5rem;
-  }
-  .btn-termin p{
-    margin-bottom: .5rem;
-  }
-  #main-info h1{
-    margin-top: 10rem;
-    margin-left: 41.5rem;
-    font-size: 3rem;
-  }
-  #main-info p{    
-    margin-left: 41.5rem;
-    font-size: 2.5rem;  
-  }
-  .scrollspy-button{
-    margin-left: 41.5rem;
-  }
-  .btn-swiss {
-    border-radius: var(--bs-btn-border-radius-lg);
-  }
-  .btn-techpro-secondary{
-    border-radius: var(--bs-btn-border-radius-lg);
-  }
-  .btn-swiss span{
-    font-size: 1.5rem;
-  }
-  .btn-techpro-secondary span{
-    font-size: 1.5rem;
-  }
-}
 @media only screen and (min-width: 360px) {
   header{
     background-color: #fff;
     border-bottom: 1px solid var(--bs-techpro-light);
+  }
+  h1{
+    font-size: 2.5rem;
   }
   #chevron-background{
     display: none;
@@ -625,10 +587,7 @@ footer h6{
   }
   #services-section{
     padding-top: 0.5rem !important;
-  }
-  #services-section h1{
-    font-size: 2.5rem;
-  }
+  } 
   #service-cards .card{
     width: 100%;
   }
@@ -917,5 +876,117 @@ footer h6{
       width:90px;
       height: auto;
     }
+  }
+}
+
+@media only screen and (min-width: 2048px){ 
+  h1, h1 > span{
+    font-size: 3rem;
+  }
+  h5{
+    font-size: 1.5rem;
+  }
+  h6, span{
+    font-size: 1.2rem;
+  }  
+  .service-list2{
+    font-size: 1.2rem;
+  }
+  #main-background-image{
+    margin-right: -23.5rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 1));  
+  }
+  .faq a{
+    font-size: 1.4rem;
+  }
+  #faq-section .card-body{
+    font-size: 1.2rem;
+  }
+  .timeline::before{
+    margin-bottom: 25px;
+  }
+  .timeline{
+    .step-number{
+      font-size: 1.5rem;
+    }
+    h3{
+      font-size: 1.7rem;
+    }
+    p{
+      font-size: 1.3rem;
+    }
+  }
+}
+
+@media only screen and (min-width: 2560px){
+  #home .row{
+    margin-top: 4rem;
+  }
+  #main-info h1, h1 > span{
+    font-size: 4rem;
+  }
+  #main-background-image{
+    margin-top: -38.5rem;
+    margin-right: -39.5rem;
+  }
+  h1{
+    font-size: 3rem;
+  } 
+  h5{
+    font-size: 2rem;
+  }
+  h6{
+    font-size: 1.7rem;
+  }
+  span, .service-list{
+    font-size: 1.5rem;
+  }
+  .service-list2{
+    font-size: 1.5rem;
+  }
+  #faq-section .card-body {
+    font-size: 1.5rem;
+  }
+}
+
+@media only screen and (min-width: 2880px) and (max-width: 3455px){
+  #chevron-background{
+      margin-left: -14rem;  
+    } 
+  header li{
+    margin-top: -1rem;
+    font-size: 1.5rem;
+  }
+  .btn-termin{
+    width: 110%;
+    font-size: 1.4rem;
+    margin-top: .5rem;
+  }
+  .btn-termin p{
+    margin-bottom: .5rem;
+  }
+  #main-info h1{
+    margin-top: 10rem;
+    margin-left: 41.5rem;
+    font-size: 3rem;
+  }
+  #main-info p{    
+    margin-left: 41.5rem;
+    font-size: 2.5rem;  
+  }
+  .scrollspy-button{
+    margin-left: 41.5rem;
+  }
+  .btn-swiss {
+    border-radius: var(--bs-btn-border-radius-lg);
+  }
+  .btn-techpro-secondary{
+    border-radius: var(--bs-btn-border-radius-lg);
+  }
+  .btn-swiss span{
+    font-size: 1.5rem;
+  }
+  .btn-techpro-secondary span{
+    font-size: 1.5rem;
   }
 }
