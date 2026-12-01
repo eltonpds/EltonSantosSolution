@@ -836,11 +836,7 @@ footer h6{
     gap: 2rem !important;
   }
   #developing{
-    margin-top: 2rem;
-
-    h1{
-      padding-top: 1rem;
-    }
+    margin-top: 1rem;
 
     .row{
       gap: initial !important;
