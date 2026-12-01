@@ -663,6 +663,11 @@ footer h6{
     margin-right: -2.6rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
   }
+  #chevron-background{
+    display: block;
+    margin-top: 0rem;
+    height: 70%;
+  }
   #inline-services{
     display: block;
     margin-top: 1rem;
@@ -706,6 +711,10 @@ footer h6{
 }
 
 @media only screen and (min-width: 744px){
+  #chevron-background{
+    margin-left: -16.5rem;
+    height: 70%;
+  }
   #main-background-image{
     margin-right: -7rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .1), rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 1));  
@@ -720,6 +729,10 @@ footer h6{
 }
 
 @media only screen and (min-width: 768px){
+  #chevron-background{
+    margin-left: -13rem;
+    height: 70%;
+  }
   #main-background-image{
     margin-right: -2.2rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .8),rgba(0, 0, 0, 1));  
@@ -764,6 +777,10 @@ footer h6{
 }
 
 @media only screen and (min-width: 960px){
+  #chevron-background{
+    margin-left: -18rem;
+    height: 75%;
+  }
   #main-background-image{
     margin-right: -8.2rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
@@ -771,6 +788,11 @@ footer h6{
 }
 
 @media only screen and (min-width: 1280px){
+  #chevron-background{
+    margin-top: 2rem;
+    margin-left: -17rem;
+    height: 100%;
+  }
   #main-info h1{
     font-size: 3rem;
   }
@@ -818,6 +840,9 @@ footer h6{
 }
 
 @media only screen and (min-width: 1366px){  
+  #chevron-background{
+    margin-left: -18rem;
+  }
   #main-background-image{
     margin-right: -7.8rem;
   }
@@ -838,6 +863,9 @@ footer h6{
 }
 
 @media only screen and (min-width: 1536px){  
+  #chevron-background{
+    margin-left: -19rem;
+  }
   #main-background-image{
     margin-top: -31rem;
     margin-bottom: 2rem;
@@ -857,6 +885,10 @@ footer h6{
   .scrollspy img {
     width: 45px !important;
     height: auto;
+  }
+  #chevron-background{
+    margin-top: -1rem;
+    margin-left: -31rem;
   }
   #main-background-image{
     margin-top: -31rem;
@@ -892,6 +924,10 @@ footer h6{
   .service-list2{
     font-size: 1.2rem;
   }
+  #chevron-background{
+    margin-top: -1.8rem;
+    margin-left: -36rem;
+  }
   #main-background-image{
     margin-right: -23.5rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 1));  
@@ -924,6 +960,10 @@ footer h6{
   }
   #main-info h1, h1 > span{
     font-size: 4rem;
+  }
+  #chevron-background{
+    margin-top: -6rem;
+    margin-left: -54rem;
   }
   #main-background-image{
     margin-top: -38.5rem;
