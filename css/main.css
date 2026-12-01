@@ -213,7 +213,8 @@ section .card:hover{
   }
 }
 #prices{
-  background-color: var(--bs-main-background-color);
+  background-color: #fff;
+  padding-bottom: 3rem;
 }
 article .card{
     color: #000;
@@ -237,12 +238,16 @@ article .card{
   font-size: .9rem;
 }
 #developing{
-  background-color: #fff;
+  background-color: var(--bs-main-background-color);
+
+  .btn-question{
+  vertical-align: baseline;
+  }
 }
 .development-section{
-  border: 1px solid rgba(30, 41, 59, .3);
+  border: 2px solid rgba(30, 41, 59, .3);
   border-radius: var(--bs-border-radius-lg);
-
+  background-color: #fff;
   .image-title{
     color: #fff;
     height: 6rem;
@@ -251,6 +256,9 @@ article .card{
     border-top-left-radius: var(--bs-border-radius-sm);
     border-top-right-radius: var(--bs-border-radius-sm);
     background-color: var(--bs-secundary-background-color);
+  }
+  .development-section-child .card-body{
+    background-color: var(--bs-main-background-color);
   }
   .development-section-icon{
     margin-left: .5rem;
@@ -284,12 +292,9 @@ article .card{
   vertical-align: baseline;
   color: #000;
   text-align: left;
-  background-color:  #fff;
-  padding-top: 10px;
+  background-color:  var(--bs-main-background-color);
+  /* padding-top: 10px; */
   font-weight: 500;
-}
-.faq .faq-arrow-icon{
-  margin-top: -1px;
 }
 .faq .card-body{
   padding-bottom: 1rem;
@@ -302,6 +307,7 @@ article .card{
   font-size: 1.07rem;
   color: #000 !important;
   background-color: #fff  !important;
+  margin-bottom: 1rem;
 }
 
 /* Work Process */
@@ -574,7 +580,7 @@ footer h6{
     width: 32px;
     height: 32px;
   }
-  main .container{
+  #home.container{
     padding-bottom: 1rem;
   }
   #main-background-image{
@@ -656,7 +662,7 @@ footer h6{
 }
 
 @media only screen and (min-width: 601px){
-  main .container{
+  #home.container{
     padding-bottom: 1rem;
   }
   #main-background-image{
@@ -1011,7 +1017,7 @@ footer h6{
       font-size: 1rem;
     }
   }
-  main .container{
+  #home.container{
     height: 560px;
   }
   #home .row{
@@ -1040,7 +1046,7 @@ footer h6{
   #home .row{
     margin-bottom: 5rem;
   }
-  main .container{
+  #home.container{
     height: 870px;
   }
   #main-info {
@@ -1080,7 +1086,7 @@ footer h6{
       font-size: 1.5rem;
     }
   }
-  main .container{
+  #home.container{
     height: 1000px;
   }
   #main-info {
@@ -1117,7 +1123,7 @@ footer h6{
   #chevron-background{
     margin-left: -130rem;
   }
-  main .container{
+  #home.container{
     height: 900px;
   }
   #main-background-image{
@@ -1167,7 +1173,7 @@ footer h6{
     margin-top: 0rem;
     margin-left: -210rem;
   }
-  main .container{
+  #home.container{
     height: 1200px;
   }
   #main-background-image{
