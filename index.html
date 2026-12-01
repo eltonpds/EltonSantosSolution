@@ -56,7 +56,16 @@
             <div class="container">
                 <div class="row">
                     <div class="col" id="main-info">
-                        <img id="chevron-background" src="./images/background-images/bright-chevron-arrows.webp" />
+                        <picture id="chevron-background">
+                            <source srcset="./images/background-images/bright-chevron-arrows-581.webp" media="(min-width: 5120px)">
+                            <source srcset="./images/background-images/bright-chevron-arrows-411.webp" media="(min-width: 3440px)">
+                            <source srcset="./images/background-images/bright-chevron-arrows-271.webp" media="(min-width: 1920px)">
+                            <source srcset="./images/background-images/bright-chevron-arrows-203.webp" media="(min-width: 1280px)">
+                            <source srcset="./images/background-images/bright-chevron-arrows-136.webp" media="(min-width: 744px)">
+                            <source srcset="./images/background-images/bright-chevron-arrows-98.webp" media="(min-width: 601px)">
+                            <source srcset="./images/background-images/bright-chevron-arrows.webp">
+                            <img src="./images/background-images/bright-chevron-arrows.webp" />
+                        </picture>  
                         <h1>
                             Zuverlässige <br id="main-break-row">
                             IT-Lösung <br>
@@ -82,7 +91,9 @@
                     </div>
                 </div>                
                 <picture id="main-background-image">
-                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 4320px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-3344.webp" media="(min-width: 7680px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2508.webp" media="(min-width: 5120px)">
+                    <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-2400.webp" media="(min-width: 3840px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1800.webp" media="(min-width: 2560px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1140x520.webp" media="(min-width: 1920px)">
                     <source srcset="./images/background-images/moderner-arbeitsplatzt-mit-schweizer-bergblick-1140.webp" media="(min-width: 1280px)">
@@ -134,7 +145,7 @@
                 <h5 class="text-center mb-4">
                     Competent. Schnell. Zuverlässig. Transparent.
                 </h5>
-                <div id="service-cards" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-2">
+                <div id="service-cards" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 row-cols-xxl-2 g-2">
                     <div class="col" style="display: flex; justify-content: center;">
                             <div class="card mb-2 h-100">
                                 <img src="./icons/service-icons/new-maintanance-icon.png" class="card-img-top icons" alt="...">
@@ -245,7 +256,7 @@
             <div class="container">
                 <h1 class="text-center">Faire Preise, Festpreise</h1>
                 <h5 class="text-center">Transparenz ist unsere Priorität</h5>
-                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-2 justify-content-between">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 row-cols-xxl-2 g-2 justify-content-between">
                     <div class="col">
                         <div class="card mt-2 h-100">
                             <div class="card-body">
@@ -392,7 +403,7 @@
                 </div>
 
                 <div class="row gap-5">
-                    <div class="col col-md-12 col-xl-6 d-flex">
+                    <div class="col col-sm-6 col-md-12 col-xl-6 col-xxl-12 d-flex">
                         <div id="faq-section" class="development-section align-items-stretch">
                             <div class="d-flex image-title align-items-center">
                                 <img class="development-section-icon" src="./icons/development-icons/new-faq-icon-128.webp">
@@ -492,7 +503,7 @@
                             </div>     
                         </div>
                     </div>
-                    <div class="col d-flex">                    
+                    <div class="col col-sm-6 col-md-12 col-xl-6 col-xxl-12 d-flex">                    
                         <div id="work-process" class="development-section">
                             <div class="d-flex image-title align-items-center">
                                 <img id="work-process-icon" src="./icons/development-icons/work-process-128.webp" />
@@ -558,7 +569,7 @@
         <section id="contact" style="scroll-margin-top: 96.8px;">
             <div class="container d-flex-inline justify-content-evenly">
                 <div class="row justify-content-center">
-                    <div class="col col-xl-6">
+                    <div class="col col-xl-6 col-xxl-12">
                         <div id="contact-section" class="my-4">
                             <h3>
                                 Kontaktieren Sie uns
@@ -569,11 +580,11 @@
                                 Wir sind gerne für sie da! <br>
                             </p>
                             <span class="contact-span"><img src="./icons/contact-icons/telefon-icon-32.webp" alt="Phone Icon" /> +99 99 999 99 99</span><br>
-                            <span class="contact-span"><img src="./icons/contact-icons/email-icon-32.webp" alt="Email Icon" /> info@techpro.com</span><br>
+                            <span class="contact-span"><img src="./icons/contact-icons/email-icon-32.webp" alt="Email Icon" /> info@eltonsantos.net</span><br>
                             <span class="contact-span"><img src="./icons/contact-icons/location-icon-32.webp" alt="Location Icon" /> Uznach, St. Gallen, Schweiz</span><br>
                         </div>
                     </div>
-                    <div class="col col-xl-6">    
+                    <div class="col col-xl-6 col-xxl-12">    
                         <div id="form" class="p-2">
                             <form>
                                 <h3>Ihre Anfrage</h3>

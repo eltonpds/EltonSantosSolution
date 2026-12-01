@@ -11,12 +11,12 @@
   --bs-btn-border-radius-sm: 20px;
   --bs-btn-border-radius-lg: 50px;
   --bs-steps-border-radius: 50px;
-  --bs-main-background-color: #F5F7FA; 
-  --bs-secundary-background-color: #1E293B; 
-  --bs-terciary-background-color: #4b586c; 
+  --bs-main-background-color: #F5F7FA;
+  --bs-secundary-background-color: #1E293B;
+  --bs-terciary-background-color: #4b586c;
 }
 
-body {  
+body {
   background-color: var(--bs-main-background-color) !important;
 }
 
@@ -36,8 +36,8 @@ body {
   left: 0;
   bottom: -2.5px;
   width: 100%;
-  height: 2px; 
-  background-color: var(--bs-swiss); 
+  height: 2px;
+  background-color: var(--bs-swiss);
   border-radius: 2px;
 
   transform: scaleX(0);
@@ -110,11 +110,11 @@ p{
   max-width: 100vw;
   /* max-height: 100dvh; */
 }
-#main-background-image{ 
+#main-background-image{
   position:relative;
   float:right;
-  min-width: 0;        
-  min-height: 0;       
+  min-width: 0;
+  min-height: 0;
   /* max-width: 100vw;   */
   /* max-height: 100vh; */
   width: auto;
@@ -123,7 +123,7 @@ p{
   z-index: -1;
   margin-top: -7rem;
   margin-right: -.7rem;
-  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
+  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
 }
 .arrow-icons{
   display: inline-flex;
@@ -191,10 +191,10 @@ section .card img {
   background-color: #fff;
   transition: width 0.3s;
 }
-section .card{    
+section .card{
   border: 1px solid var(--bs-techpro-light) !important;
-  background-color: var(--bs-main-background-color);    
-  
+  background-color: var(--bs-main-background-color);
+
   transition: font-size 0.3s, width 0.3s, margin-top 0.3s, color 0.3s, background-color 0.3s linear;
 }
 section .card:hover{
@@ -227,7 +227,7 @@ article .card{
     color: #fff;
     background-color: var(--bs-secundary-background-color);
     border: 2px solid var(--bs-techpro-color) !important;
-    
+
   .btn-primary{
     border-color: #fff !important;
     background-color: var(--bs-swiss) !important;
@@ -254,7 +254,7 @@ article .card{
   }
   .development-section-icon{
     margin-left: .5rem;
-    max-width:128px; 
+    max-width:128px;
     height:60px !important;
   }
   #pc-icon{
@@ -276,11 +276,11 @@ article .card{
   transform: rotate(180deg);
 }
 /* Class to be Manipulated via JS */
-.clickedFaq {    
+.clickedFaq {
   color: #fff !important;
   background-color: var(--bs-secundary-background-color)  !important;
 }
-.faq a{    
+.faq a{
   vertical-align: baseline;
   color: #000;
   text-align: left;
@@ -294,7 +294,7 @@ article .card{
 .faq .card-body{
   padding-bottom: 1rem;
 }
-.faq a:hover{    
+.faq a:hover{
   color: #fff !important;
   background-color: var(--bs-secundary-background-color)  !important;
 }
@@ -390,8 +390,8 @@ border-color: #0878E8;
 transform: translateX(5px);
 }
 
-#contact{   
-  background-image: url('../images/background-images/twilight-laketown-church-tower.png');
+#contact{
+  background-image: url('../images/background-images/twilight-laketown-church-tower-original.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -456,9 +456,9 @@ footer h6{
     margin-left: 87rem;
     font-size: 3rem;
   }
-  #main-info p{    
+  #main-info p{
     margin-left: 87rem;
-    font-size: 3rem;  
+    font-size: 3rem;
   }
   .btn-termin{
     width: 110%;
@@ -474,13 +474,13 @@ footer h6{
     border-radius: var(--bs-btn-border-radius-lg);
   }
   #chevron-background{
-    margin-left: -17rem;  
-  }    
+    margin-left: -17rem;
+  }
 }
 @media only screen and (min-width: 3456px)   {
   #chevron-background{
-    margin-left: -17rem;  
-  }   
+    margin-left: -17rem;
+  }
   header li{
     margin-top: -1rem;
     font-size: 1.5rem;
@@ -490,9 +490,9 @@ footer h6{
     margin-left: 60rem;
     font-size: 3rem;
   }
-  #main-info p{    
+  #main-info p{
     margin-left: 60rem;
-    font-size: 3rem;  
+    font-size: 3rem;
   }
   .scrollspy-button{
     margin-left: 60rem;
@@ -529,7 +529,7 @@ footer h6{
   }
   #chevron-background{
     display: none;
-  }  
+  }
   #main-info h1{
     margin-left: -7rem;
     font-size: 1.8rem;
@@ -579,15 +579,15 @@ footer h6{
   }
   #main-background-image{
     position: relative;
-    margin-top: -19rem; 
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .4),rgba(0, 0, 0, .6),rgba(0, 0, 0, 1));  
+    margin-top: -19rem;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .4),rgba(0, 0, 0, .6),rgba(0, 0, 0, 1));
   }
   #inline-services{
     display: none;
   }
   #services-section{
     padding-top: 0.5rem !important;
-  } 
+  }
   #service-cards .card{
     width: 100%;
   }
@@ -633,7 +633,7 @@ footer h6{
   #main-background-image{
     margin-top: -19rem;
     margin-right: -.7rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, 1));  
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, 1));
   }
   .faq-arrow-icon{
     float: right;
@@ -642,7 +642,7 @@ footer h6{
 
 @media only screen and (min-width: 390px){
   #main-background-image{
-    margin-top: -19rem; 
+    margin-top: -19rem;
   }
   #contact .col{
     flex: none;
@@ -655,23 +655,23 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 601px){ 
+@media only screen and (min-width: 601px){
   main .container{
     padding-bottom: 1rem;
   }
   #main-background-image{
     margin-right: -2.6rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));  
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
   }
   #chevron-background{
     display: block;
     margin-top: 0rem;
-    height: 70%;
+    margin-left: -13rem;
   }
   #inline-services{
     display: block;
     margin-top: 1rem;
-    
+
     .d-flex{
       align-items: baseline;
       gap: 1rem;
@@ -712,12 +712,12 @@ footer h6{
 
 @media only screen and (min-width: 744px){
   #chevron-background{
-    margin-left: -16.5rem;
-    height: 70%;
+    margin-top: -1rem;
+    margin-left: -17.5rem;
   }
   #main-background-image{
     margin-right: -7rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .1), rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 1));  
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .1), rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 1));
   }
   .btn-swiss :first-child{
     width: 32px;
@@ -730,12 +730,12 @@ footer h6{
 
 @media only screen and (min-width: 768px){
   #chevron-background{
-    margin-left: -13rem;
-    height: 70%;
+    margin-top: -1.5rem;
+    margin-left: -15.5rem;
   }
   #main-background-image{
     margin-right: -2.2rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .8),rgba(0, 0, 0, 1));  
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, .2),rgba(0, 0, 0, .8),rgba(0, 0, 0, 1));
   }
   #service-cards .card{
     width: 95%;
@@ -751,7 +751,7 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 800px){  
+@media only screen and (min-width: 800px){
   #main-background-image{
     margin-right: -3.2em;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
@@ -766,7 +766,8 @@ footer h6{
     height: auto;
   }
 }
-@media only screen and (min-width: 810px){ 
+
+@media only screen and (min-width: 810px){
   #main-background-image{
     margin-right: -3.5rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
@@ -778,8 +779,7 @@ footer h6{
 
 @media only screen and (min-width: 960px){
   #chevron-background{
-    margin-left: -18rem;
-    height: 75%;
+    margin-left: -19rem;
   }
   #main-background-image{
     margin-right: -8.2rem;
@@ -789,16 +789,15 @@ footer h6{
 
 @media only screen and (min-width: 1280px){
   #chevron-background{
-    margin-top: 2rem;
-    margin-left: -17rem;
-    height: 100%;
+    margin-top: -1rem;
+    margin-left: -19.5rem;
   }
   #main-info h1{
     font-size: 3rem;
   }
   #main-info p{
     font-size: 2rem;
-  } 
+  }
   #main-second-break-row{
     display: block;
   }
@@ -836,12 +835,20 @@ footer h6{
     h1{
       padding-top: 1rem;
     }
+
+    .row{
+      gap: initial !important;
+
+      .development-section{
+        width: 95%;
+      }
+    }
   }
 }
 
-@media only screen and (min-width: 1366px){  
+@media only screen and (min-width: 1366px){
   #chevron-background{
-    margin-left: -18rem;
+    margin-left: -19.5rem;
   }
   #main-background-image{
     margin-right: -7.8rem;
@@ -856,15 +863,15 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 1440px){  
+@media only screen and (min-width: 1440px){
   #main-background-image{
     margin-right: -4.5rem;
   }
 }
 
-@media only screen and (min-width: 1536px){  
+@media only screen and (min-width: 1536px){
   #chevron-background{
-    margin-left: -19rem;
+    margin-left: -19.5rem;
   }
   #main-background-image{
     margin-top: -31rem;
@@ -874,7 +881,7 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 1920px){   
+@media only screen and (min-width: 1920px){
   .btn-termin p{
     padding-top: .18rem;
   }
@@ -888,7 +895,7 @@ footer h6{
   }
   #chevron-background{
     margin-top: -1rem;
-    margin-left: -31rem;
+    margin-left: -32rem;
   }
   #main-background-image{
     margin-top: -31rem;
@@ -911,7 +918,7 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 2048px){ 
+@media only screen and (min-width: 2048px){
   h1, h1 > span{
     font-size: 3rem;
   }
@@ -920,7 +927,7 @@ footer h6{
   }
   h6, span{
     font-size: 1.2rem;
-  }  
+  }
   .service-list2{
     font-size: 1.2rem;
   }
@@ -930,7 +937,7 @@ footer h6{
   }
   #main-background-image{
     margin-right: -23.5rem;
-    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 1));  
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0),rgba(0, 0, 0, 1));
   }
   .faq a{
     font-size: 1.4rem;
@@ -963,7 +970,7 @@ footer h6{
   }
   #chevron-background{
     margin-top: -6rem;
-    margin-left: -54rem;
+    margin-left: -49rem;
   }
   #main-background-image{
     margin-top: -38.5rem;
@@ -971,7 +978,7 @@ footer h6{
   }
   h1{
     font-size: 3rem;
-  } 
+  }
   h5{
     font-size: 2rem;
   }
@@ -989,44 +996,265 @@ footer h6{
   }
 }
 
-@media only screen and (min-width: 2880px) and (max-width: 3455px){
+@media only screen and (min-width: 3440px){
   #chevron-background{
-      margin-left: -14rem;  
-    } 
-  header li{
-    margin-top: -1rem;
-    font-size: 1.5rem;
+    margin-top: -7rem;
+    margin-left: -80rem;
   }
-  .btn-termin{
-    width: 110%;
-    font-size: 1.4rem;
-    margin-top: .5rem;
+  .btn-termin {
+    img {
+      width: 50px !important;
+      height: auto  !important;
+    }
+    p{
+      padding-top: .35rem;
+      font-size: 1rem;
+    }
   }
-  .btn-termin p{
-    margin-bottom: .5rem;
+  main .container{
+    height: 560px;
   }
-  #main-info h1{
-    margin-top: 10rem;
-    margin-left: 41.5rem;
+  #home .row{
+    margin-bottom: 5rem;
+  }
+  #main-info {
+    margin-top: -3rem;
+  }
+  #main-background-image{
+    margin-top: -40.5rem;
+    margin-right: -67rem;
+  }
+}
+
+@media only screen and (min-width: 3840px){
+  #chevron-background{
+    margin-top: 3rem;
+    margin-left: -87rem;
+  }
+  .btn-termin {
+    p{
+      padding-top: .35rem;
+      font-size: 1.2rem;
+    }
+  }
+  #home .row{
+    margin-bottom: 5rem;
+  }
+  main .container{
+    height: 870px;
+  }
+  #main-info {
+    margin-top: -8rem;
+  }
+  #main-background-image{
+    margin-top: -45rem;
+    margin-right: -79.5rem;
+  }
+  #inline-services{
+    figure{
+      margin-top: -4rem;
+      figcaption{
+        font-size: 2rem;
+      }
+    }
+    img{
+      width: 90px;
+      height: auto;
+    }
+    .divider{
+      margin-top: -3rem;
+      height: 200px;
+      width: 3px;
+    }
+  }
+}
+
+@media only screen and (min-width: 4096px){
+  .btn-termin {
+    img {
+      width: 60px !important;
+      height: auto  !important;
+    }
+    p{
+      padding-top: .4rem;
+      font-size: 1.5rem;
+    }
+  }
+  main .container{
+    height: 1000px;
+  }
+  #main-info {
+    margin-top: -5rem;
+  }
+  #chevron-background{
+    margin-left: -96rem;
+  }
+  #main-background-image{
+    margin-top: -47.8rem;
+    margin-right: -87.5rem;
+    padding-bottom: initial;
+  }
+  #inline-services{
+    figure{
+      margin-top: -2rem;
+      figcaption{
+        font-size: 1.5rem;
+      }
+    }
+    img{
+      width: 100px;
+      height: auto;
+    }
+    .divider{
+      margin-top: -1rem;
+      height: 200px;
+      width: 3px;
+    }
+  }
+}
+
+@media only screen and (min-width: 5120px){
+  #chevron-background{
+    margin-left: -130rem;
+  }
+  main .container{
+    height: 900px;
+  }
+  #main-background-image{
+    margin-top: -70rem;
+    margin-right: -119.5rem;
+  }
+  #main-info{
+    /* margin-top: -10rem; */
+    h1, h1 > span{
+      font-size: 5rem;
+    }
+    p{
+      font-size: 3rem;
+    }
+  }
+  .scrollspy {
+      padding: 2rem;
+    span{
+      font-size: 2.5rem;
+    }
+    img {
+      width: 60px !important;
+      height: auto;
+    }
+  }
+  #inline-services{
+    figure{
+      margin-top: -2rem;
+      figcaption{
+        font-size: 2rem;
+      }
+    }
+    img{
+      width: 110px;
+      height: auto;
+    }
+    .divider{
+      margin-top: -1rem;
+      height: 200px;
+      width: 3px;
+      }
+    }
+}
+
+@media only screen and (min-width: 7680px){
+  #chevron-background{
+    margin-top: 0rem;
+    margin-left: -210rem;
+  }
+  main .container{
+    height: 1200px;
+  }
+  #main-background-image{
+    margin-top: -90rem;
+    margin-right: -199rem;
+  }
+  #main-info{
+    h1, h1 > span{
+      font-size: 6rem;
+    }
+    p{
+      font-size: 4rem;
+    }
+  }
+  h1{
+    font-size: 6rem !important;
+  }
+  h3{
+    font-size: 5rem;
+  }
+  h4{
+    font-size: 4rem;
+  }
+  h5{
     font-size: 3rem;
   }
-  #main-info p{    
-    margin-left: 41.5rem;
-    font-size: 2.5rem;  
+  h6{
+    font-size: 2.8rem;
   }
-  .scrollspy-button{
-    margin-left: 41.5rem;
+  span{
+    font-size: 2.8rem;
   }
-  .btn-swiss {
-    border-radius: var(--bs-btn-border-radius-lg);
+  .service-list, .service-list2{
+    font-size: 2.5rem;
   }
-  .btn-techpro-secondary{
-    border-radius: var(--bs-btn-border-radius-lg);
+  #inline-services{
+    figure{
+      margin-top: -18rem;
+      figcaption{
+        font-size: 3rem;
+      }
+    }
+    img{
+      width: 150px;
+      height: auto;
+    }
+    .divider{
+      margin-top: -14rem;
+      height: 200px;
+      width: 4px;
+    }
   }
-  .btn-swiss span{
-    font-size: 1.5rem;
+  #developing{
+    h2{
+      font-size: 3rem !important;
+    }
   }
-  .btn-techpro-secondary span{
-    font-size: 1.5rem;
+  .faq {
+    a{
+      font-size: 2.5rem !important;
+    }
+    .card-body{
+      font-size: 2.5rem !important;
+    }
+  }
+  #work-process{
+    width: 100%;
+    .timeline{
+      .step-number{
+        padding: 3rem;
+        font-size: 2.5rem !important;
+      }
+      h3{
+        font-size: 3rem !important;
+      }
+      p{
+        font-size: 2.5rem !important;
+      }
+    }
+    .timeline::before{
+      margin-top: 2rem;
+      margin-left: 1.5rem;
+    }
+  }
+  #contact-section{
+    p, span{
+      font-size: 3rem !important;
+    }
   }
 }

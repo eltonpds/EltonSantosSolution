@@ -1695,7 +1695,7 @@ occupies the whole parents width */
     --bs-gutter-y: 3rem;
   }
 }
-@media (min-width: 1400px) {
+@media (min-width: 1920px) {
   .col-xxl {
     flex: 1 0 0;
   }
