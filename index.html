@@ -601,19 +601,20 @@
                         </div>
                         <div class="col col-xl-6 col-xxl-12">    
                             <div id="form" class="p-2">
-                                <form>
+                                <form action="https://formsubmit.co/info@eltonsantos.net" method="POST">
+                                    <input type="hidden" name="_template" value="table">
                                     <h3>Ihre Anfrage</h3>
                                     <div class="mb-3">
-                                        <input type="text" placeholder="Name" class="form-control" id="inputName" aria-describedby="nameHelp">
+                                        <input name="name" type="text" placeholder="Name" class="form-control" id="inputName" aria-describedby="nameHelp" required>
                                     </div>
                                     <div class="mb-3">
-                                        <input id="phone" name="phone" type="tel" placeholder="Telefon Nummer" class="form-control" id="inputTelefonNumber">
+                                        <input name="tel" type="tel"  id="phone"placeholder="Telefon Nummer" class="form-control" id="inputTelefonNumber" required>
                                     </div>
                                     <div class="mb-3">
-                                        <input type="email" placeholder="Email" class="form-control" id="inputEmail">
+                                        <input name="email" type="email" placeholder="Email" class="form-control" id="inputEmail" required>
                                     </div>
                                     <div class="mb-3">
-                                        <select class="form-select" aria-label="Default select example">
+                                        <select name="service" class="form-select" aria-label="Default select example">
                                             <option selected>Anliegen wählen</option>
                                             <option value="1">Wartung</option>
                                             <option value="2">Reinigung</option>
@@ -622,7 +623,8 @@
                                         </select>
                                     </div>
                                     <div class="mb-3">
-                                        <textarea type="text" placeholder="Ihre Nachricht" class="form-control" id="inputTextArea" rows="5"></textarea>
+                                        <textarea type="text" name="message" placeholder="Ihre Nachricht" class="form-control" id="inputTextArea" rows="5" required></textarea>
+                                        <input type="text" name="_honey" style="display:none">
                                     </div>
                                     <div class="d-flex justify-content-end">
                                         <button type="submit" class="btn btn-swiss px-5">Submit</button>
