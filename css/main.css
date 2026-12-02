@@ -397,7 +397,7 @@ transform: translateX(5px);
 }
 
 #contact{
-  background-image: url('../images/background-images/twilight-laketown-church-tower-original.webp');
+  background-image: url('../images/background-images/church/twilight-laketown-church-tower-original.webp');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -451,78 +451,6 @@ footer{
 }
 footer h6{
   margin-top: auto !important;
-}
-
-@media only screen and (min-width: 4320px)   {
-  header li{
-    font-size: 1.5rem;
-  }
-  #main-info h1{
-    margin-top: 10rem;
-    margin-left: 87rem;
-    font-size: 3rem;
-  }
-  #main-info p{
-    margin-left: 87rem;
-    font-size: 3rem;
-  }
-  .btn-termin{
-    width: 110%;
-    font-size: 1.5rem;
-  }
-  .scrollspy-button{
-    margin-left: 87rem;
-  }
-  .btn-swiss {
-    border-radius: var(--bs-btn-border-radius-lg);
-  }
-  .btn-techpro-secondary{
-    border-radius: var(--bs-btn-border-radius-lg);
-  }
-  #chevron-background{
-    margin-left: -17rem;
-  }
-}
-@media only screen and (min-width: 3456px)   {
-  #chevron-background{
-    margin-left: -17rem;
-  }
-  header li{
-    margin-top: -1rem;
-    font-size: 1.5rem;
-  }
-  #main-info h1{
-    margin-top: 10rem;
-    margin-left: 60rem;
-    font-size: 3rem;
-  }
-  #main-info p{
-    margin-left: 60rem;
-    font-size: 3rem;
-  }
-  .scrollspy-button{
-    margin-left: 60rem;
-  }
-  .btn-termin{
-    width: 110%;
-    font-size: 1.5rem;
-    margin-top: .5rem;
-  }
-  .btn-termin p{
-    margin-bottom: .5rem;
-  }
-  .btn-swiss {
-    border-radius: var(--bs-btn-border-radius-lg);
-  }
-  .btn-techpro-secondary{
-    border-radius: var(--bs-btn-border-radius-lg);
-  }
-  .btn-swiss span{
-    font-size: 1.5rem;
-  }
-  .btn-techpro-secondary span{
-    font-size: 1.5rem;
-  }
 }
 
 @media only screen and (min-width: 360px) {
@@ -633,6 +561,9 @@ footer h6{
   .contact-span{
     margin-top: 2rem !important;
   }
+  #contact{
+    background-image: url('../images/background-images/church/twilight-laketown-church-tower-414.webp');
+  }
 }
 
 @media only screen and (min-width: 375px){
@@ -714,6 +645,9 @@ footer h6{
     width: 20%;
     padding-left: .4rem;
   }
+  #contact{
+    background-image: url('../images/background-images/church/twilight-laketown-church-tower-820.webp');
+  }
 }
 
 @media only screen and (min-width: 744px){
@@ -791,6 +725,9 @@ footer h6{
     margin-right: -8.2rem;
     mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2),rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 1));
   }
+  #contact{
+    background-image: url('../images/background-images/church/twilight-laketown-church-tower-960.webp');
+  }
 }
 
 @media only screen and (min-width: 1280px){
@@ -845,6 +782,9 @@ footer h6{
         width: 95%;
       }
     }
+  }
+  #contact{
+    background-image: url('../images/background-images/church/twilight-laketown-church-tower-1280.webp');
   }
 }
 
@@ -917,9 +857,6 @@ footer h6{
       width:90px;
       height: auto;
     }
-  }
-  #contact{
-    background-image: url('../images/background-images/twilight-laketown-church-tower-uhd.webp');
   }
 }
 
