@@ -6,7 +6,7 @@ window.addEventListener('scroll', () => {
     navbar.classList.remove('fixed-top');
     navbar.style.transition = "opacity .3s ease-in-out";
     navbar.style.opacity = "1";
-  } else if (window.scrollY > 700){
+  } else if (window.scrollY > 500){
     navbar.style.transition = "opacity .8s ease-in-out";
     navbar.style.opacity = "1";
     navbar.classList.add('fixed-top'); // Adiciona uma classe CSS
@@ -60,3 +60,18 @@ for (let index = 0; index < allQuestionButton.length; index++) {
         }
     });
 };
+
+const elements = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active'); 
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+elements.forEach((element) => observer.observe(element));
